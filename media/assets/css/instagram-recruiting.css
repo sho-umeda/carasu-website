@@ -1,0 +1,51 @@
+.feature-article[data-article-slug="instagram-recruiting"] .feature-hero__copy{width:76%;}
+.feature-article[data-article-slug="instagram-recruiting"] .feature-hero h1{font-size:clamp(2rem,3vw,3.3rem);line-height:1.35;}
+.feature-article[data-article-slug="instagram-recruiting"] .feature-lead__line:last-child{margin-top:.7rem;font-size:.875rem;color:#ced2d5;}
+.feature-article[data-article-slug="instagram-recruiting"] .feature-band__copy p{font-size:1rem;}
+.feature-article[data-article-slug="instagram-recruiting"] .article-table-wrap table{font-size:1rem;}
+.feature-article[data-article-slug="instagram-recruiting"] .article-sources ol{font-size:.875rem;}
+.feature-article[data-article-slug="instagram-recruiting"] .article-table-wrap caption{padding:1rem;text-align:left;color:#f4f4f4;font-weight:700;}
+.feature-prose .ig-note,.article-sources .ig-note{font-size:.875rem;line-height:1.9;color:#bfc5c9;}
+.ig-journey,.ig-chart{margin:1.8rem 0;padding:1.5rem;border:1px solid #3a4146;border-radius:.6rem;background:#0c1115;}
+.ig-journey figcaption,.ig-chart figcaption{margin-bottom:1.3rem;color:#fff;font-size:1.1rem;font-weight:700;}
+.ig-journey ol{list-style:none;margin:0;padding:0;}
+.ig-journey li{display:grid;grid-template-columns:2rem minmax(0,1fr) auto;gap:1rem;align-items:center;padding:1.1rem 0;border-bottom:1px solid #343b40;}
+.ig-journey li:first-child{padding-top:0;}
+.ig-journey li:last-child{border-bottom:0;}
+.ig-journey li:nth-child(-n+3) .ig-step,.ig-journey li:nth-child(-n+3)>b{color:#ff8c51;}
+.ig-journey li>div>p{margin:.25rem 0 0;font-size:.95rem;}
+.ig-step{font-size:1.15rem;font-weight:700;}
+.ig-journey li>b{white-space:nowrap;font-size:.95rem;}
+.ig-journey .ig-note,.ig-chart .ig-note{margin-bottom:0;}
+.ig-chart figcaption span{display:block;margin-top:.4rem;font-size:.875rem;font-weight:400;color:#c3c8cc;}
+.ig-bars{display:grid;gap:1rem;}
+.ig-bars>div{display:grid;grid-template-columns:6.1rem minmax(0,1fr) 4.1rem;gap:.8rem;align-items:center;font-size:.95rem;}
+.ig-bars i{display:block;height:.8rem;background:linear-gradient(to right,#778087 var(--bar),#242a2e var(--bar));border-radius:2px;}
+.ig-bars b{text-align:right;font-variant-numeric:tabular-nums;}
+.ig-bars .is-accent{color:#ff965e;}
+.ig-bars .is-accent i{background:linear-gradient(to right,#f87535 var(--bar),#242a2e var(--bar));}
+.ig-template{padding:.4rem 1.5rem;background:#11171b;border:1px solid #4b423d;border-left:3px solid #ed743a;border-radius:.3rem;}
+.ig-template p{padding:.9rem 0;margin:0;border-bottom:1px solid #363e43;}
+.ig-template p:last-child{border-bottom:0;}
+.ig-template b{display:block;margin-bottom:.4rem;color:#ff9a63;font-size:.875rem;}
+.ig-callout{padding:1.4rem 1.5rem;margin:1.8rem 0;background:#181613;border-left:3px solid #ed743a;}
+.ig-callout>strong{display:block;color:#ff9a63;font-size:1.1rem;}
+.ig-callout p{margin:.7rem 0 0;}
+.ig-highlights{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:1.7rem 0;}
+.ig-highlights>div{padding:1.2rem;border:1px solid #40474d;border-radius:.5rem;background:#10161b;}
+.ig-highlights strong{color:#ff9a63;}
+.ig-highlights p{margin:.6rem 0 0;font-size:.95rem;}
+@media(max-width:700px){
+  .feature-article[data-article-slug="instagram-recruiting"] .feature-hero__copy{width:100%;}
+  .feature-article[data-article-slug="instagram-recruiting"] .feature-hero h1{font-size:clamp(1.45rem,6.1vw,2.3rem);}
+  .feature-article[data-article-slug="instagram-recruiting"] .feature-hero>img{object-position:66% center;}
+  .ig-journey,.ig-chart{padding:1.1rem;}
+  .ig-journey li{grid-template-columns:1.6rem minmax(0,1fr);gap:.5rem;}
+  .ig-journey li>b{grid-column:2;}
+  .ig-bars>div{grid-template-columns:5.4rem minmax(0,1fr) 3.8rem;gap:.5rem;font-size:.875rem;}
+  .ig-highlights{grid-template-columns:1fr;gap:.7rem;}
+  .ig-highlights>div{padding:1rem;}
+  .ig-template{padding:.3rem 1rem;}
+}
+
+.feature-article[data-article-slug="instagram-recruiting"] .article-table-wrap th[scope="row"]{white-space:nowrap;}
