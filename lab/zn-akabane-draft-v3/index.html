@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>【制作中】全力ストレッチ赤羽店 LPラフ案</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#2b2b27; --ink2:#1c1c1a; --sub:#6d6c66; --bg:#f6f5f2; --paper:#fff;
+  --gold:#c39a52; --gold2:#e2c48a; --gold-deep:#a37c36; --line:#e6e3dc;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;color:var(--ink);background:#d9d7d1;line-height:1.85;font-size:15px;-webkit-text-size-adjust:100%}
+.page{max-width:480px;margin:0 auto;background:var(--bg);overflow:hidden;padding-bottom:76px;box-shadow:0 0 50px rgba(0,0,0,.25)}
+a{color:inherit;text-decoration:none}
+.en{font-family:"Montserrat",sans-serif;font-weight:900;letter-spacing:-.01em}
+.g{color:var(--gold-deep)}
+.num{font-family:"Montserrat",sans-serif;font-weight:900}
+
+/* 写真の仮枠（写真が入る場所） */
+.ph{position:relative;background:linear-gradient(150deg,#55524a,#2b2a26 60%,#1c1c1a);color:#d8cdb6;display:flex;align-items:flex-end;justify-content:flex-start;font-size:11px;line-height:1.5;padding:10px 12px;overflow:hidden}
+.ph::before{content:"PHOTO";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font-family:"Montserrat",sans-serif;font-weight:900;font-size:26px;letter-spacing:.2em;color:rgba(255,255,255,.08)}
+.ph.light{background:linear-gradient(160deg,#e9e6df,#cfcbc1);color:#6d6c66}
+.ph.light::before{color:rgba(0,0,0,.07)}
+
+/* ボタン */
+.pill{display:inline-flex;align-items:center;justify-content:space-between;gap:14px;background:linear-gradient(90deg,var(--gold),var(--gold2));color:#fff;font-weight:900;border-radius:999px;padding:10px 12px 10px 26px;font-size:16px;letter-spacing:.06em;box-shadow:0 8px 20px rgba(163,124,54,.35)}
+.pill i{width:38px;height:38px;border-radius:50%;background:#fff;color:var(--gold-deep);display:flex;align-items:center;justify-content:center;font-style:normal;font-weight:900}
+.pill.dark{background:var(--ink);box-shadow:none;font-size:13px;padding:8px 10px 8px 24px}
+.pill.dark i{background:transparent;color:#fff;width:28px;height:28px}
+.pill.white{background:#fff;color:var(--ink);box-shadow:none}
+.pill.white i{background:var(--ink);color:#fff;width:30px;height:30px}
+
+/* ヘッダー */
+.head{position:absolute;top:0;left:0;right:0;z-index:5;display:flex;align-items:center;justify-content:space-between;padding:14px 16px}
+.logo{line-height:1.1}
+.logo b{display:block;font-size:17px;font-weight:900;letter-spacing:.06em}
+.logo span{font-family:"Montserrat",sans-serif;font-size:8.5px;font-weight:700;letter-spacing:.22em;color:var(--gold-deep)}
+.head .pill{font-size:12.5px;padding:9px 18px;box-shadow:none}
+
+/* ファーストビュー */
+.fv{position:relative;background:linear-gradient(180deg,#f3f1ec 0,#e7e4dc 100%);padding-top:78px;text-align:center}
+.fv::before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 40%,rgba(255,255,255,.7) 40% 46%,transparent 46%),linear-gradient(115deg,transparent 62%,rgba(255,255,255,.5) 62% 71%,transparent 71%)}
+.fv>*{position:relative}
+.fv h1{font-size:30px;font-weight:900;line-height:1.4;letter-spacing:.04em}
+.fv h1 .g{color:var(--gold-deep)}
+.offer{display:inline-block;margin-top:14px;background:#fff;border:2px solid var(--gold);border-radius:14px;padding:10px 22px 8px;box-shadow:0 8px 22px rgba(163,124,54,.18)}
+.offer small{display:inline-block;background:var(--gold);color:#fff;font-size:11.5px;font-weight:900;letter-spacing:.1em;border-radius:999px;padding:1px 12px}
+.offer .row{display:flex;align-items:baseline;justify-content:center;gap:8px;margin-top:2px}
+.offer .lbl{font-size:17px;font-weight:900}
+.offer .lbl b{font-family:"Montserrat",sans-serif;font-size:24px}
+.offer .price{font-size:50px;line-height:1.05;color:var(--gold-deep)}
+.offer .price span{font-size:14px;font-family:"Noto Sans JP",sans-serif;font-weight:900}
+.offer .old{font-size:12px;color:var(--sub)}
+.offer .old s{margin-right:6px}
+.fv .tags{display:flex;justify-content:center;gap:6px;margin-top:14px}
+.fv .tags span{font-size:12px;font-weight:900;border:1px solid var(--ink);border-radius:4px;padding:2px 8px;background:rgba(255,255,255,.6)}
+.fv .brand{font-size:13px;font-weight:900;letter-spacing:.2em;margin-top:12px}
+.laurels{display:flex;justify-content:center;gap:8px;margin-top:8px}
+.laurel{width:98px;border-radius:50px;padding:8px 4px;font-size:10px;font-weight:700;line-height:1.35;color:var(--ink);border-left:3px double var(--gold);border-right:3px double var(--gold)}
+.laurel .num{display:block;font-size:24px;color:var(--gold-deep);line-height:1.1}
+.fv .ph{height:250px;margin-top:10px;align-items:flex-start}
+.fv .cta-wrap{display:flex;justify-content:center;margin:-29px 0 -29px;z-index:3}
+.fv .band{background:var(--ink2);color:#fff;font-weight:900;font-size:13.5px;letter-spacing:.2em;line-height:1.8;padding:46px 12px 14px}
+.fv .band b{color:var(--gold2)}
+.fv .cite{background:var(--ink2);color:#a9a69c;font-size:9.5px;line-height:1.6;text-align:left;padding:0 16px 14px}
+
+/* 大きな英字の地紋 */
+.ghost{font-family:"Montserrat",sans-serif;font-weight:900;font-size:86px;line-height:.9;white-space:nowrap;color:transparent;-webkit-text-stroke:1px rgba(43,43,39,.09);letter-spacing:-.02em;margin-left:-8px;user-select:none}
+.ghost.fill{color:#fff;-webkit-text-stroke:0}
+
+/* 変化のカード（横に流れる） */
+.change{margin:22px -20px 0;padding:4px 0 0;position:relative;overflow:hidden}
+.marquee{display:flex;gap:12px;width:max-content;animation:flow 34s linear infinite;position:relative}
+@keyframes flow{to{transform:translateX(-50%)}}
+.card{width:232px;flex:none;background:var(--bg);border-radius:6px;overflow:hidden}
+.card .pair{display:grid;grid-template-columns:1fr 1fr;gap:2px}
+.card .ph{height:150px;font-size:10px}
+.card .plate{background:var(--ink2);color:#fff;text-align:center;padding:8px 6px 10px}
+.card .plate small{display:block;font-size:11px;font-weight:700;color:var(--gold2)}
+.card .plate .num{font-size:30px;line-height:1.1}
+.card .plate .num span{font-size:13px}
+.card .who{font-size:10.5px;color:var(--sub);text-align:center;padding:6px}
+.sample{font-size:10.5px;color:var(--sub);text-align:center;margin-top:12px}
+
+/* 見出し */
+section{padding:56px 20px}
+.lead-en{font-size:15px;color:#8c8a82}
+h2{font-size:25px;font-weight:900;line-height:1.5;letter-spacing:.06em}
+h2 .g{color:var(--gold-deep)}
+.center{text-align:center}
+p.body{font-size:14px;color:#4a4944;margin-top:14px}
+p.body b{color:var(--gold-deep)}
+
+/* メディア（お客様の声の中に小さく） */
+.media{margin-top:24px;text-align:center}
+.media .slash{font-size:12.5px;font-weight:900}
+.media .logos{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:8px}
+.media .ph{height:48px;justify-content:center;align-items:center;font-size:10px;border-radius:4px}
+.media .ph::before{display:none}
+
+/* 施術の特徴 */
+.feature{background:#fff}
+.feature .photo{position:relative;margin-top:20px}
+.feature .photo .ph{height:230px;border-radius:14px;align-items:flex-start}
+.feature .badge{position:absolute;left:10px;bottom:-14px;background:#fff;border-radius:60px;padding:8px 16px;font-size:12px;font-weight:900;line-height:1.5;box-shadow:0 6px 18px rgba(0,0,0,.14);border-left:3px double var(--gold);border-right:3px double var(--gold)}
+.feature .badge span{color:var(--gold-deep)}
+.method{list-style:none;display:grid;gap:10px;margin-top:34px}
+.method li{display:grid;grid-template-columns:46px 1fr;gap:12px;align-items:center;background:var(--bg);border-radius:10px;padding:14px}
+.method .n{font-family:"Montserrat",sans-serif;font-weight:900;font-size:28px;color:var(--gold-deep);line-height:1;text-align:center}
+.method b{display:block;font-size:16px;line-height:1.5}
+.method span{display:block;font-size:12.5px;color:#4a4944;line-height:1.7}
+.feature h3.mini{font-size:15px;font-weight:900;margin-top:30px;text-align:center}
+.gains{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:10px}
+.gains li{font-size:13px;font-weight:900;background:var(--ink2);color:#fff;border-radius:999px;padding:5px 14px}
+.feature .foot{font-size:10.5px;color:var(--sub);margin-top:12px}
+
+/* 評価 */
+.score{background:#fff}
+.score .big{display:flex;align-items:flex-end;justify-content:center;gap:10px;margin-top:18px}
+.score .big .num{font-size:74px;line-height:.9;color:var(--ink)}
+.score .big div{font-size:11.5px;color:var(--sub);text-align:left;line-height:1.5;padding-bottom:6px}
+.score .big div b{display:block;color:var(--gold);font-size:18px;letter-spacing:3px}
+.bars{margin-top:22px;display:grid;gap:12px}
+.bar{display:grid;grid-template-columns:96px 1fr 38px;align-items:center;gap:10px;font-size:13px;font-weight:700}
+.bar i{display:block;height:8px;background:var(--line);border-radius:4px;overflow:hidden}
+.bar i b{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--gold2));border-radius:4px}
+.bar .num{text-align:right;font-size:16px}
+.voices{display:grid;gap:10px;margin-top:24px}
+.voice{background:var(--bg);border-radius:10px;padding:16px 16px 14px;position:relative}
+.voice::before{content:"“";position:absolute;left:10px;top:-10px;font-family:"Montserrat",sans-serif;font-size:54px;font-weight:900;color:var(--gold2);line-height:1}
+.voice b{display:block;font-size:16px;line-height:1.6;padding-top:8px}
+.voice span{font-size:11.5px;color:var(--sub)}
+.src{font-size:10.5px;color:var(--sub);margin-top:12px}
+
+/* 料金 */
+.service .en.title{font-size:44px;line-height:1}
+.plan{background:#fff;border-radius:12px;padding:22px 18px;margin-top:20px;position:relative;box-shadow:0 6px 24px rgba(0,0,0,.06)}
+.plan.best{border:2px solid var(--gold)}
+.plan .rib{position:absolute;top:-13px;left:18px;background:var(--gold);color:#fff;font-size:12px;font-weight:900;padding:2px 14px;border-radius:999px;letter-spacing:.08em}
+.plan small.cat{font-size:11.5px;color:var(--sub);font-weight:700}
+.plan h3{font-size:20px;font-weight:900;letter-spacing:.04em}
+.plan .price{display:flex;align-items:baseline;gap:12px;margin-top:6px}
+.plan .old{font-size:13px;color:var(--sub);text-decoration:line-through}
+.plan .now{font-size:46px;line-height:1.1;color:var(--gold-deep)}
+.plan .now span{font-size:13px;font-family:"Noto Sans JP",sans-serif}
+.plan p{font-size:13px;color:#4a4944;margin-top:6px}
+.plan .pill{display:flex;margin-top:14px;font-size:15px}
+.note{font-size:11px;color:var(--sub);line-height:1.7;margin-top:14px}
+
+/* 空き状況（見本） */
+.aki{background:#fff;border-radius:12px;padding:18px 16px;margin-top:22px;box-shadow:0 6px 24px rgba(0,0,0,.06);scroll-margin-top:40px}
+.aki .h{display:flex;align-items:center;justify-content:space-between}
+.aki .h b{font-size:17px;font-weight:900}
+.aki .h small{font-size:11px;font-weight:900;color:#c0392b;border:1px solid #c0392b;border-radius:4px;padding:0 6px}
+.aki .tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:12px}
+.aki .tabs span{text-align:center;font-size:13px;font-weight:900;border:1.5px solid var(--line);border-radius:8px;padding:6px}
+.aki .tabs span.on{border-color:var(--gold);background:#fbf6ec;color:var(--gold-deep)}
+.aki .days{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin-top:12px}
+.aki .days span{text-align:center;font-size:12px;font-weight:700;line-height:1.35;border-radius:8px;padding:6px 0;background:var(--bg)}
+.aki .days span.on{background:var(--ink);color:#fff}
+.aki .days span em{display:block;font-style:normal;font-size:10px;opacity:.75}
+.aki .slots{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:12px}
+.aki .slots span{text-align:center;font-family:"Montserrat",sans-serif;font-weight:800;font-size:13px;border:1.5px solid var(--gold);color:var(--gold-deep);border-radius:8px;padding:7px 0}
+.aki .slots span.x{border-color:var(--line);color:#bbb8b0;text-decoration:line-through}
+.aki .pill{display:flex;margin-top:14px;font-size:15px}
+.aki .memo{font-size:11px;color:#c0392b;line-height:1.7;margin-top:10px}
+
+/* トレーナー */
+.trainers{padding:0;position:relative}
+.trainers .wall{display:grid;grid-template-columns:1fr 1fr;gap:2px}
+.trainers .wall .ph{height:210px}
+.trainers .over{position:absolute;left:0;right:0;top:0;height:422px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:rgba(28,28,26,.35);color:#fff;text-align:center;gap:10px}
+.trainers .over .en{font-size:38px;line-height:1.05}
+.trainers .over b{font-size:19px;letter-spacing:.08em;line-height:1.6}
+.tlist{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:24px 20px 10px;-webkit-overflow-scrolling:touch}
+.tcard{flex:0 0 70%;scroll-snap-align:center;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 6px 24px rgba(0,0,0,.08)}
+.tcard .ph{height:290px}
+.tcard div.t{padding:12px 16px 16px}
+.tcard .en{font-size:22px;letter-spacing:.06em}
+.tcard small{font-size:11px;color:var(--sub);margin-left:8px}
+.tcard p{font-size:12.5px;color:#4a4944;line-height:1.8;margin-top:2px}
+.tcard a{display:block;text-align:center;margin-top:10px;border:1.5px solid var(--ink);border-radius:999px;padding:8px;font-size:13px;font-weight:900}
+.swipe{text-align:center;font-size:11px;color:var(--sub);padding-bottom:36px}
+
+/* 流れ */
+.flow{background:#fff}
+.steps{display:grid;gap:0;margin-top:22px}
+.steps div{display:grid;grid-template-columns:52px 1fr;gap:12px;padding-bottom:20px;position:relative}
+.steps div::after{content:"";position:absolute;left:25px;top:44px;bottom:0;width:1px;background:var(--gold)}
+.steps div:last-child::after{display:none}
+.steps .num{width:52px;height:44px;font-size:30px;color:var(--gold-deep);line-height:44px;text-align:center}
+.steps b{display:block;font-size:16px;padding-top:6px}
+.steps span{font-size:13px;color:#4a4944;line-height:1.7;display:block}
+
+/* よくある質問 */
+.faq .lead-en{font-size:18px}
+details{background:#fff;border-bottom:1px solid var(--line);padding:16px 14px}
+details:first-of-type{margin-top:16px}
+summary{font-weight:700;font-size:14px;cursor:pointer;list-style:none;padding-right:28px;position:relative;line-height:1.6}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";position:absolute;right:0;top:0;font-weight:400;font-size:18px;line-height:1.3}
+details[open] summary::after{content:"−"}
+details p{font-size:13.5px;color:#4a4944;margin-top:10px}
+
+/* 店舗 */
+.studio{position:relative}
+.studio .ghost{position:absolute;top:26px;left:0}
+.studio .en.title{font-size:40px;text-align:center;position:relative}
+.studio .ph{height:200px;border-radius:12px;margin-top:18px}
+.route{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:6px}
+.route .ph{height:86px;border-radius:8px;margin:0;font-size:10px}
+.route .ph::before{display:none}
+.info{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:18px}
+.info th{width:82px;text-align:left;vertical-align:top;padding:11px 0;border-bottom:1px solid var(--line);font-weight:900}
+.info td{padding:11px 0;border-bottom:1px solid var(--line)}
+
+/* 最後 */
+.final{background:linear-gradient(180deg,#4a4843,#1c1c1a);color:#fff;padding:0}
+.final .top{padding:64px 20px 56px;text-align:center}
+.final .top b{display:block;font-size:25px;font-weight:900;line-height:1.6;letter-spacing:.1em;margin-bottom:20px}
+.final .top small{display:block;font-size:11.5px;color:#c9c6bc;margin-top:14px}
+.final a.row{display:block;padding:36px 22px;border-top:1px solid rgba(255,255,255,.25);position:relative}
+.final a.row .en{display:block;font-size:34px;line-height:1.05}
+.final a.row span{font-size:12.5px;font-weight:700}
+.final a.row::after{content:"↗";position:absolute;right:22px;bottom:34px;font-size:24px}
+footer{background:var(--ink2);color:#a9a69c;font-size:10.5px;text-align:center;padding:26px 16px 30px}
+footer b{display:block;color:#fff;font-size:15px;letter-spacing:.08em}
+
+/* 追従バー */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;pointer-events:none}
+.sticky div{max-width:480px;margin:0 auto;display:grid;grid-template-columns:1fr 88px;gap:8px;padding:8px 10px 10px;background:rgba(28,28,26,.94);pointer-events:auto}
+.sticky a{display:flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;font-weight:900;font-size:15px;padding:12px 8px}
+.sticky a.main{background:linear-gradient(90deg,var(--gold),var(--gold2));color:#fff}
+.sticky a.main small{font-size:11px;background:#fff;color:var(--gold-deep);border-radius:999px;padding:1px 9px}
+.sticky a.line{background:#fff;color:var(--ink);font-size:13px}
+
+/* 現れ方 */
+.rise{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.rise.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.marquee{animation:none}.rise{opacity:1;transform:none}}
+.draftbar{position:sticky;top:0;z-index:60;background:#c0392b;color:#fff;font-size:11.5px;font-weight:700;text-align:center;padding:6px 10px;line-height:1.5;letter-spacing:.02em}
+</style>
+</head>
+<body>
+<div class="page">
+<div class="draftbar">制作中のラフ案です（公式サイトではありません）｜写真・数値の一部は見本</div>
+
+<!-- ファーストビュー -->
+<div class="fv">
+  <header class="head">
+    <div class="logo"><b>全力ストレッチ</b><span>AKABANE / ZENRYOKU STRETCH</span></div>
+    <a class="pill" href="#plan">初回 4,900円〜</a>
+  </header>
+  <h1>デスクワークで固まった<br><span class="g">首・肩・腰</span>に。</h1>
+  <div class="offer">
+    <small>はじめての方限定</small>
+    <div class="row"><span class="lbl">初回<b>60</b>分</span><span class="num price">4,900<span>円（税込）</span></span></div>
+    <p class="old"><s>通常 13,200円</s>90分は6,900円</p>
+  </div>
+  <div class="tags"><span>赤羽駅 徒歩4分</span><span>完全個室</span><span>女性トレーナー</span></div>
+  <p class="brand">全力ストレッチ 赤羽店</p>
+  <div class="laurels">
+    <div class="laurel"><span class="num">4.53</span>口コミ評価<br>71件 ※1</div>
+    <div class="laurel"><span class="num">4.7</span>技術・仕上がり<br>の評価 ※1</div>
+    <div class="laurel"><span class="num">93<small style="font-size:14px">%</small></span>リピート率<br>※2</div>
+  </div>
+  <div class="ph light">【写真】トレーナー3人の切り抜き（腰から上・黒のウェア・カメラ目線）。背景は抜いて、この淡い地の上に置く</div>
+  <div class="cta-wrap"><a class="pill" href="#aki">空き状況を見る <i>→</i></a></div>
+  <p class="band"><b>もみほぐしてから、伸ばす。</b><br>可動域から変える、全力ストレッチ。</p>
+  <p class="cite">※1 ホットペッパービューティー掲載の評価（2026年12月1日時点・直近1年）。※2 公式サイト記載の数値（算出の条件は掲載前に確認）。効果の感じ方には個人差があります。</p>
+</div>
+
+<!-- 施術の特徴（コンセプト・効果・理由をまとめた） -->
+<section class="feature" id="feature">
+  <p class="lead-en en">OUR METHOD</p>
+  <h2>もみほぐしてから、<br><span class="g">伸ばす。</span></h2>
+  <p class="body">揉むだけ、伸ばすだけでは、数日で元に戻ります。硬さの原因が<b>奥の筋肉</b>に残っているからです。全力ストレッチは、<b>元格闘家のオーナー</b>がスポーツトレーニングとタイ古式マッサージの経験から編み出した手法。表面をしっかりほぐしてから、奥まで伸ばします。</p>
+  <div class="photo">
+    <div class="ph">【写真】施術中・トレーナーが全身を使って伸ばしている</div>
+    <div class="badge"><span>元格闘家</span>が編み出した<br>体幹軸調整ストレッチ</div>
+  </div>
+  <ol class="method">
+    <li class="rise"><span class="n">01</span><p><b>強めの圧で、もみほぐす</b><span>表面の固さをゆるめ、奥まで届く状態をつくります。</span></p></li>
+    <li class="rise"><span class="n">02</span><p><b>「4つの軸」を伸ばして整える</b><span>肩甲骨・横隔膜・骨盤・足の重心を、1回の施術ですべてケア。</span></p></li>
+    <li class="rise"><span class="n">03</span><p><b>完全個室で、女性トレーナーがマンツーマン</b><span>全3室。ウェア・タオルつきで、仕事帰りに手ぶらでどうぞ。</span></p></li>
+  </ol>
+  <h3 class="mini">施術後に多い声</h3>
+  <ul class="gains"><li>首と肩が、軽い</li><li>腰の張りが、抜ける</li><li>立ち姿が、変わる</li></ul>
+  <div class="change">
+  <div class="marquee">
+    <div class="card"><div class="pair"><div class="ph light">前｜前屈</div><div class="ph">後｜前屈</div></div><div class="plate"><small>前屈の深さ</small><span class="num">+12<span>cm</span></span></div><p class="who">40代・会社員／90分・1回</p></div>
+    <div class="card"><div class="pair"><div class="ph light">前｜腕上げ</div><div class="ph">後｜腕上げ</div></div><div class="plate"><small>肩の上がる角度</small><span class="num">+25<span>°</span></span></div><p class="who">50代・営業職／60分・1回</p></div>
+    <div class="card"><div class="pair"><div class="ph light">前｜横向き</div><div class="ph">後｜横向き</div></div><div class="plate"><small>頭の位置（前への出方）</small><span class="num">-4<span>cm</span></span></div><p class="who">30代・エンジニア／90分・3回</p></div>
+    <div class="card"><div class="pair"><div class="ph light">前｜開脚</div><div class="ph">後｜開脚</div></div><div class="plate"><small>開脚の角度</small><span class="num">+18<span>°</span></span></div><p class="who">40代・ゴルフ歴10年／90分・1回</p></div>
+    <div class="card"><div class="pair"><div class="ph light">前｜前屈</div><div class="ph">後｜前屈</div></div><div class="plate"><small>前屈の深さ</small><span class="num">+12<span>cm</span></span></div><p class="who">40代・会社員／90分・1回</p></div>
+    <div class="card"><div class="pair"><div class="ph light">前｜腕上げ</div><div class="ph">後｜腕上げ</div></div><div class="plate"><small>肩の上がる角度</small><span class="num">+25<span>°</span></span></div><p class="who">50代・営業職／60分・1回</p></div>
+    <div class="card"><div class="pair"><div class="ph light">前｜横向き</div><div class="ph">後｜横向き</div></div><div class="plate"><small>頭の位置（前への出方）</small><span class="num">-4<span>cm</span></span></div><p class="who">30代・エンジニア／90分・3回</p></div>
+    <div class="card"><div class="pair"><div class="ph light">前｜開脚</div><div class="ph">後｜開脚</div></div><div class="plate"><small>開脚の角度</small><span class="num">+18<span>°</span></span></div><p class="who">40代・ゴルフ歴10年／90分・1回</p></div>
+  </div>
+</div>
+  <p class="foot">※上の数値と人物は見本です。実際のお客様の計測と写真に差し替えます。※お客様の感想にもとづく内容で、効果を保証するものではありません。</p>
+</section>
+
+<!-- 料金 -->
+<section class="service" id="plan">
+  <p class="en title">FIRST<br>TRIAL</p>
+  <p style="font-size:13px;font-weight:700;margin-top:10px">まずは1回、身体の変化を確かめてください。</p>
+
+  <div class="plan best rise">
+    <span class="rib">おすすめ</span>
+    <small class="cat">はじめての方限定</small>
+    <h3>全力ストレッチ 90分</h3>
+    <div class="price"><span class="old">通常 19,800円</span><span class="num now">6,900<span>円（税込）</span></span></div>
+    <p>4つの軸を全身まとめて。可動域の変化をいちばん感じやすいコースです。</p>
+    <a class="pill" href="#aki">90分で日時を選ぶ <i>→</i></a>
+  </div>
+
+  <div class="plan rise">
+    <small class="cat">はじめての方限定</small>
+    <h3>全力ストレッチ 60分</h3>
+    <div class="price"><span class="old">通常 13,200円</span><span class="num now">4,900<span>円（税込）</span></span></div>
+    <p>気になる場所を中心に。まず一度、体感してみたい方へ。</p>
+    <a class="pill" href="#aki">60分で日時を選ぶ <i>→</i></a>
+  </div>
+  <p class="note">※口コミのご投稿が条件です。※通常価格は男性料金（女性は60分8,800円・90分13,200円）。※指名は別途3,300円。※入会金・年会費はかかりません。回数券のご案内は、ご希望を伺ってからにしています。</p>
+  <div class="aki" id="aki">
+    <div class="h"><b>空き状況・ご予約</b><small>見本</small></div>
+    <div class="tabs"><span class="on">90分 6,900円</span><span>60分 4,900円</span></div>
+    <div class="days"><span class="on">12/4<em>金</em></span><span>12/5<em>土</em></span><span>12/6<em>日</em></span><span>12/7<em>月</em></span><span>12/8<em>火</em></span></div>
+    <div class="slots"><span class="x">10:00</span><span>11:30</span><span class="x">13:00</span><span>14:30</span><span>16:00</span><span class="x">17:30</span><span class="x">19:00</span><span>20:30</span></div>
+    <a class="pill" href="#aki">この日時で予約へ進む <i>→</i></a>
+    <p class="memo">※この枠は見本です。予約システムとホットペッパーの空き枠を連携したうえで、ここで日時を選んで予約確定まで完了できるようにします。</p>
+  </div>
+</section>
+
+<!-- 評価 -->
+<section class="score">
+  <p class="lead-en en center">REVIEWS</p>
+  <h2 class="center">いちばん評価されているのは、<br><span class="g">「技術」です。</span></h2>
+  <div class="big"><span class="num">4.53</span><div><b>★★★★★</b>ホットペッパービューティー<br>総合評価（口コミ71件）</div></div>
+  <div class="bars">
+    <div class="bar"><span>技術・仕上がり</span><i><b style="width:94%"></b></i><span class="num">4.7</span></div>
+    <div class="bar"><span>接客サービス</span><i><b style="width:92%"></b></i><span class="num">4.6</span></div>
+    <div class="bar"><span>雰囲気</span><i><b style="width:88%"></b></i><span class="num">4.4</span></div>
+    <div class="bar"><span>メニュー・料金</span><i><b style="width:84%"></b></i><span class="num">4.2</span></div>
+  </div>
+  <div class="voices">
+    <div class="voice rise"><b>終わった瞬間、肩が上まで回った。身体が軽い。</b><span>40代・会社員（見本）</span></div>
+    <div class="voice rise"><b>どこが硬いのか、なぜ張るのかまで説明してくれた。</b><span>40代・会社員（見本）</span></div>
+    <div class="voice rise"><b>痛気持ちいい。この強さは他では受けられない。</b><span>50代・自営業（見本）</span></div>
+  </div>
+  <div class="media">
+    <span class="slash">メディア掲載</span>
+    <div class="logos"><div class="ph light">掲載誌①</div><div class="ph light">掲載誌②</div><div class="ph light">番組①</div><div class="ph light">番組②</div></div>
+  </div>
+  <p class="src">評価は2026年12月1日時点。声は口コミの傾向をもとにした見本で、掲載時は許可をいただいた実際の声に差し替えます。</p>
+</section>
+
+<!-- トレーナー -->
+<section class="trainers" id="trainer">
+  <div class="wall"><div class="ph">【顔のアップ】</div><div class="ph">【顔のアップ】</div><div class="ph">【顔のアップ】</div><div class="ph">【顔のアップ】</div></div>
+  <div class="over"><span class="en">OUR<br>TRAINERS</span><b>私たちが、全力で<br>あなたの身体を変えます。</b><a class="pill white" href="#tlist" style="font-size:13px;padding:8px 10px 8px 22px">トレーナーを見る <i>↓</i></a></div>
+  <div class="tlist" id="tlist">
+    <div class="tcard"><div class="ph">【写真】RIKO（縦長・ウェア姿）</div><div class="t"><span class="en">RIKO</span><small>トレーナー</small><p>得意：姿勢づくり・肩甲骨<br>ひとこと：（本人の言葉）</p><a href="#aki">指名して予約する</a></div></div>
+    <div class="tcard"><div class="ph">【写真】KANON（縦長・ウェア姿）</div><div class="t"><span class="en">KANON</span><small>トレーナー</small><p>得意：深く、的確に伸ばす<br>ひとこと：（本人の言葉）</p><a href="#aki">指名して予約する</a></div></div>
+    <div class="tcard"><div class="ph">【写真】NARUMI（縦長・ウェア姿）</div><div class="t"><span class="en">NARUMI</span><small>トレーナー</small><p>得意：しなやかな柔軟ケア<br>ひとこと：（本人の言葉）</p><a href="#aki">指名して予約する</a></div></div>
+    <div class="tcard"><div class="ph">【写真】MOMOKA（縦長・ウェア姿）</div><div class="t"><span class="en">MOMOKA</span><small>マネージャー</small><p>得意：強めの圧のもみほぐし<br>ひとこと：（本人の言葉）</p><a href="#plan">空き状況を見る</a></div></div>
+  </div>
+  <p class="swipe">← 横にめくれます →</p>
+</section>
+
+<!-- 流れ -->
+<section class="flow">
+  <p class="lead-en en">FLOW</p>
+  <h2>手ぶらで来て、<br>寝ているだけ。</h2>
+  <div class="steps">
+    <div><span class="num">1</span><p><b>ネットで予約</b><span>このページで空いている日時を選ぶだけ。当日の予約もできます。</span></p></div>
+    <div><span class="num">2</span><p><b>お着替え・カウンセリング</b><span>つらい場所と強さの好みを伺い、身体の硬さを確かめます。</span></p></div>
+    <div><span class="num">3</span><p><b>もみほぐし → ストレッチ</b><span>全身をほぐしてから、トレーナーが伸ばします。強さはいつでも変えられます。</span></p></div>
+    <div><span class="num">4</span><p><b>変化の確認とご説明</b><span>施術前との違いを一緒に確かめ、家でできるケアをお伝えします。</span></p></div>
+  </div>
+</section>
+
+<!-- よくある質問 -->
+<section class="faq">
+  <p class="lead-en en">FAQ</p>
+  <h2>よくあるご質問</h2>
+  <details open><summary>1回でも変化は感じられますか？</summary><p>多くの方が、施術直後に肩の上がり方や前屈の深さの違いを感じられます。良い状態を保つには、最初は2週間に1度が目安です。（※頻度は要確認）</p></details>
+  <details><summary>身体がかなり硬いのですが、大丈夫ですか？</summary><p>大歓迎です。背骨まわりをゆるめるところから始め、無理に伸ばすことはしません。</p></details>
+  <details><summary>痛いですか？</summary><p>圧は強めで「痛気持ちいい」と言われることが多いです。強さはお好みに合わせます。</p></details>
+  <details><summary>トレーナーの指名はできますか？</summary><p>できます（指名料3,300円）。指名なしでもご予約いただけます。</p></details>
+  <details><summary>何を持っていけばいいですか？</summary><p>何も要りません。お着替え・タオル・お飲み物をご用意しています。</p></details>
+</section>
+
+<!-- 店舗 -->
+<section class="studio">
+  <div class="ghost">STUDIO</div>
+  <p class="en title">STUDIO</p>
+  <div class="ph">【写真】個室の内観（明るめ・広角）</div>
+  <div class="route"><div class="ph light">①赤羽駅東口を直進</div><div class="ph light">②はんこ屋さん21を右折</div><div class="ph light">③ビルの入口</div></div>
+  <table class="info">
+    <tr><th>住所</th><td>東京都北区赤羽2-17-7 プライム赤羽 4階<br>赤羽駅東口から徒歩4分</td></tr>
+    <tr><th>営業時間</th><td>10時〜22時（不定休・完全予約制）</td></tr>
+    <tr><th>お部屋</th><td>完全個室 3室</td></tr>
+    <tr><th>お支払い</th><td>クレジットカード・QR決済・交通系</td></tr>
+  </table>
+</section>
+
+<!-- 最後 -->
+<section class="final">
+  <div class="top">
+    <b>固まった身体を、<br>今日、変える。</b>
+    <a class="pill" href="#aki">初回体験を予約する <i>→</i></a>
+    <small>個室は3室のみ。夜の時間帯から埋まります。</small>
+  </div>
+  <a class="row" href="#aki"><span class="en">WEB<br>RESERVE</span><span>空き状況を見てネットで予約</span></a>
+  <a class="row" href="#"><span class="en">LINE</span><span>LINEで相談・予約</span></a>
+  <a class="row" href="#"><span class="en">CALL US</span><span>お電話で予約（10時〜22時）</span></a>
+</section>
+
+<footer><b>全力ストレッチ 赤羽店</b>ラフ案 第3版（写真・数値の一部・お客様の声は見本）</footer>
+</div>
+
+<div class="sticky"><div>
+  <a class="main" href="#aki"><small>初回 4,900円〜</small>空きを見て予約</a>
+  <a class="line" href="#">LINE</a>
+</div></div>
+
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rise').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
