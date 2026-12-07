@@ -1,0 +1,38 @@
+.feature-article[data-article-slug="x-employee-advocacy"] .feature-hero__copy h1{font-size:clamp(2rem,3.25vw,3.5rem);line-height:1.4;}
+.adv-note{font-size:.875rem!important;line-height:1.85!important;color:#bbb!important;}
+.adv-chart,.adv-flow{margin:2rem 0;padding:clamp(1.2rem,3vw,2rem);border:1px solid #414141;background:#151515;}
+.adv-chart figcaption,.adv-flow figcaption{font-size:1.2rem;font-weight:700;margin-bottom:1.5rem;line-height:1.6;}
+.adv-chart figcaption span,.adv-flow figcaption span{display:block;font-size:.875rem;font-weight:400;color:#bbb;margin-top:.4rem;}
+.adv-chart__row{display:grid;grid-template-columns:8em minmax(0,1fr) 3.8em;gap:.8rem;align-items:center;margin:1.2rem 0;font-size:1rem;}
+.adv-chart__row>div{height:1.25rem;background:#262626;}
+.adv-chart__row i{display:block;height:100%;background:#aaa;}
+.adv-chart__row b{text-align:right;font-variant-numeric:tabular-nums;}
+.adv-chart__row--focus{color:#ffa66a;font-weight:700;}
+.adv-chart__row--focus i{background:#ef8034;}
+.adv-flow__grid{display:grid;grid-template-columns:1fr;gap:1rem;}
+.adv-flow__grid>div{padding:1.5rem;border:1px solid #414141;background:#1c1c1c;}
+.adv-flow__grid h3{margin:.5rem 0 1rem!important;}
+.adv-flow__grid p:last-child{margin:0;}
+.adv-flow__boundary{border-color:#9a5830!important;}
+.adv-eyebrow{font-size:.875rem;letter-spacing:.12em;color:#f5a067;font-weight:700;}
+.adv-flow small{font-size:.875rem;color:#ccc;}
+.adv-callout{border-left:3px solid #ed7d31;padding:1.25rem 1.5rem;background:#191919;margin:2rem 0;}
+.adv-callout>strong{display:block;font-size:1.3rem;line-height:1.65;}
+.adv-callout p:last-child{margin-bottom:0;}
+.adv-table{overflow-x:auto;margin:1.5rem 0;border:1px solid #444;}
+.adv-table table{border-collapse:collapse;width:100%;min-width:460px;font-size:1rem;line-height:1.85;}
+.adv-table th,.adv-table td{padding:1rem 1.1rem;text-align:left;vertical-align:top;border-bottom:1px solid #383838;}
+.adv-table thead{background:#252525;color:#fff;}
+.adv-table tbody th{width:32%;color:#f7a16b;}
+.adv-table tbody tr:last-child>*{border-bottom:0;}
+.adv-rules{padding-left:0!important;list-style:none;counter-reset:rules;display:grid;gap:1rem;margin:2rem 0;}
+.adv-rules>li{counter-increment:rules;padding:1.5rem;border:1px solid #454545;background:#171717;}
+.adv-rules>li::before{content:"0" counter(rules);display:block;color:#ef914f;font-weight:800;font-size:2rem;}
+.adv-rules h3{margin:.5rem 0!important;}
+.adv-rules p{margin-bottom:0;}
+.adv-actions li{margin-bottom:1.2rem;}
+.adv-actions strong{color:#fff;}
+.adv-sources li{margin-bottom:1rem;line-height:1.9;}
+@media(min-width:1100px){.adv-flow__grid{grid-template-columns:1.1fr 1fr 1.1fr;}.adv-flow__grid>div{padding:1.1rem;}.adv-flow__grid h3{font-size:1.15rem;}.adv-flow__grid p,.adv-flow__grid li{font-size:1rem;}.adv-flow__grid ul,.adv-flow__grid ol{padding-left:1.2rem;}}
+@media(max-width:600px){.feature-article[data-article-slug="x-employee-advocacy"] .feature-hero__copy h1{font-size:clamp(1.45rem,5.6vw,2rem);}.adv-chart__row{grid-template-columns:7.4em minmax(0,1fr) 3.5em;gap:.4rem;font-size:.875rem;}.adv-rules>li{padding:1.2rem;}}
+@media(max-width:600px){.feature-article[data-article-slug="x-employee-advocacy"] .feature-hero>img{object-position:82% center;}}
