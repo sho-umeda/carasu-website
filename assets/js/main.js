@@ -210,9 +210,25 @@
       video.dataset.loaded = '1';
     }
 
+    // 制作実績の動画は保存させない（2026-12-07 取締役指示）。
+    // ブラウザ標準の「ダウンロード」「再生速度」「ピクチャー イン ピクチャー」を
+    // 消し、右クリックの「名前を付けて動画を保存」も出さない。
+    function lockDownload(video) {
+      if (!video) return;
+      video.setAttribute('controlslist', 'nodownload noplaybackrate noremoteplayback');
+      video.setAttribute('disablepictureinpicture', '');
+      video.setAttribute('disableremoteplayback', '');
+      try { video.disablePictureInPicture = true; } catch (e) {}
+      try { video.disableRemotePlayback = true; } catch (e) {}
+      video.addEventListener('contextmenu', function (e) { e.preventDefault(); });
+      video.addEventListener('dragstart', function (e) { e.preventDefault(); });
+    }
+
     vMedias.forEach(function (media) {
+      media.addEventListener('contextmenu', function (e) { e.preventDefault(); });
       var video = media.querySelector('.vwork-loop');
       if (!video) return;
+      lockDownload(video);
       video.muted = true;            // 念のためJS側でも固定
       video.defaultMuted = true;
       video.volume = 0;
@@ -250,7 +266,7 @@
     modal.setAttribute('aria-label', '制作実績の再生');
     modal.innerHTML =
       '<div class="vmodal-inner">' +
-        '<div class="vmodal-stage"><video playsinline controls preload="metadata"></video></div>' +
+        '<div class="vmodal-stage"><video playsinline controls preload="metadata" controlslist="nodownload noplaybackrate noremoteplayback" disablepictureinpicture disableremoteplayback></video></div>' +
         '<div class="vmodal-bar">' +
           '<div><div class="vmodal-title"></div><div class="vmodal-client"></div></div>' +
           '<div class="vmodal-actions">' +
@@ -262,6 +278,8 @@
     document.body.appendChild(modal);
 
     var mVideo  = modal.querySelector('video');
+    lockDownload(mVideo);
+    modal.addEventListener('contextmenu', function (e) { e.preventDefault(); });
     var mTitle  = modal.querySelector('.vmodal-title');
     var mClient = modal.querySelector('.vmodal-client');
     var mSound  = modal.querySelector('[data-sound]');
