@@ -38,7 +38,8 @@ a{color:inherit;text-decoration:none}
 ul,ol{list-style:none}
 button{font:inherit;color:inherit;background:none;border:none;cursor:pointer}
 ::selection{background:var(--ink);color:#fff}
-h1,h2,h3,h4{font-weight:700;line-height:1.3;letter-spacing:.005em}
+h1,h2,h3,h4{font-weight:700;line-height:1.3;letter-spacing:.005em;text-wrap:balance;word-break:auto-phrase}
+.know b,.facts .v,.eq-head{text-wrap:balance}
 .wrap{width:100%;max-width:1200px;margin-inline:auto;padding-inline:var(--pad)}
 .sec{padding-block:var(--sec)}
 .sec--white{background:var(--bg-2)}
@@ -238,7 +239,7 @@ h1,h2,h3,h4{font-weight:700;line-height:1.3;letter-spacing:.005em}
 @media(max-width:900px){.band{grid-template-columns:1fr}}
 
 /* 大きな英字の飾り */
-.ghost{font-family:var(--font-display);font-size:clamp(4.5rem,13vw,11rem);line-height:.85;color:transparent;-webkit-text-stroke:1px var(--line-2);letter-spacing:.01em;margin-bottom:-.18em;user-select:none;white-space:nowrap}
+.sec-head p.ghost,.ghost{margin-top:0;font-family:var(--font-display);font-size:clamp(4rem,13vw,11rem);line-height:.85;color:transparent;-webkit-text-stroke:1px var(--line-2);letter-spacing:.01em;margin-bottom:-.18em;user-select:none;white-space:nowrap}
 .sec--ink .ghost{-webkit-text-stroke-color:var(--line-ink)}
 
 /* 写真の枠（撮影後に差し替える場所） */
@@ -529,6 +530,88 @@ h1,h2,h3,h4{font-weight:700;line-height:1.3;letter-spacing:.005em}
 [data-rv].is-in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){[data-rv]{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 .no-js [data-rv]{opacity:1;transform:none}
+
+/* ===== スマートフォン（インスタ広告から来る人の大半）向けの仕上げ ===== */
+@media(max-width:900px){
+  .hd{background:rgba(13,13,13,.96)}
+  .hd.is-solid{background:#f4f3ef}
+}
+@media(max-width:640px){
+  :root{--sec:64px;--header-h:60px}
+  body{font-size:15.5px}
+  .sec-head{margin-bottom:28px}
+  .sec-head h2{font-size:1.5rem;line-height:1.4}
+  .hero{padding-top:calc(var(--header-h) + 28px)}
+  .hero-word{font-size:7rem;top:var(--header-h);opacity:.7}
+  .hero .eyebrow{font-size:13.5px;letter-spacing:.1em;gap:.6em}
+  .hero .eyebrow::before{width:20px}
+  .hero-badge{font-size:14.5px;padding:10px 12px;margin-top:16px;width:100%}
+  .hero h1{font-size:min(2.3rem,7.5vw);margin-top:16px;line-height:1.32}
+  .hero-lead{margin-top:16px;font-size:15px}
+  .hero-cta{margin-top:22px;gap:10px}
+  .hero-cta .btn{min-height:56px}
+  .hero-cta-note{display:none}
+  .hero-phones{margin-top:34px;max-width:400px;aspect-ratio:1/.95}
+  .hero-credit{bottom:-30px;font-size:10.5px}
+  .hero-strip-wrap{margin-top:50px;transform:translateY(64px)}
+  .mq.after-hero{padding-top:calc(64px + 32px)}
+  .eqbox{padding:22px 18px}
+  .eq-head{font-size:1.02rem;gap:8px 10px}
+  .eq-head .nb{white-space:nowrap}
+  .cost-grid>*{min-width:0}
+  .eq-head b{font-size:1.7em}
+  .eq{margin-top:12px}
+  .eq-i{padding:10px 0}
+  .eq-v .num{font-size:2.9rem}
+  .eq-i--res{padding:14px 18px}
+  .facts li{padding:12px 18px}
+  .why-num .num{font-size:7.4rem}
+  .why h2{font-size:1.45rem;line-height:1.45}
+  .why-pts{margin-top:28px}
+  .reel{gap:8px;row-gap:14px}
+  .reel .ph{border-radius:16px;padding:4px}.reel .ph-in{border-radius:12px}
+  .can li{grid-template-columns:40px 1fr;gap:14px;padding:20px 0}
+  .can .n{font-size:26px}
+  .can h3{font-size:1.05rem;line-height:1.5}
+  .phone{width:min(250px,70vw)}
+  .day{padding:20px 18px}
+  .alt{gap:8px;padding-top:22px;margin-top:28px}
+  .cost-box{padding:20px 16px}
+  .cost-main .num{font-size:4.4rem}
+  .calc dt{font-size:13.5px}
+  .ppl{font-size:14px}
+  .ppl th,.ppl td{padding:12px 4px}
+  .ppl thead th{font-size:11px;white-space:normal;line-height:1.4}
+  .cond li{padding:18px 18px 20px}
+  .cond .num{font-size:30px}
+  .cond h3{margin-top:8px}
+  .honest div{padding-right:0}
+  .co-lead{font-size:1.15rem}
+  .co-tbl th{width:5.6em}
+  .faq summary{gap:12px;padding:18px 0;font-size:.98rem}
+  .faq .a{padding:0 4px 20px 28px;font-size:14.5px}
+  .cta h2{font-size:1.6rem}
+  .form{padding:22px 16px}
+  .form h3{font-size:1.1rem}
+  .ft{padding:36px 0 96px}
+  .dock{padding:8px 12px calc(8px + env(safe-area-inset-bottom));gap:8px}
+  .dock p{font-size:10.5px}
+  .dock p b{font-size:14px}
+  .dock .btn{min-height:44px;padding:0 12px;font-size:12.5px}
+}
+@media(max-width:359px){
+  .hd .btn{font-size:11px;padding:0 10px}
+  .ppl{font-size:13px}
+  .ppl th,.ppl td{padding:10px 2px}
+  .ppl tbody td:nth-child(2){font-size:1.02rem}
+  .eq-k{font-size:11px;letter-spacing:0}
+  .eq-v .num{font-size:2.4rem}
+  .eq-op{font-size:1.2rem}
+  .why-num .num{font-size:6rem}
+  .dock p{display:none}
+  .dock .btn{width:100%}
+  .chip{font-size:10px;padding:5px 7px}
+}
 </style>
 </head>
 
@@ -586,7 +669,7 @@ h1,h2,h3,h4{font-weight:700;line-height:1.3;letter-spacing:.005em}
   <div class="wrap hero-strip-wrap">
     <div class="strip">
       <div class="eqbox">
-        <p class="eq-head"><span class="eq-tag">国の助成金を活用</span>受講料の<b>75%</b>が助成されます</p>
+        <p class="eq-head"><span class="eq-tag">国の助成金を活用</span><span class="nb">受講料の<b>75%</b>が助成されます</span></p>
         <div class="eq" role="img" aria-label="受講料40万円から、国の助成金32.4万円を引いて、実質7.6万円">
           <div class="eq-i"><span class="eq-k">受講料（税込）</span><span class="eq-v"><span class="num">40</span>万円</span></div>
           <span class="eq-op" aria-hidden="true">−</span>
@@ -645,7 +728,7 @@ h1,h2,h3,h4{font-weight:700;line-height:1.3;letter-spacing:.005em}
   <div class="wrap">
     <div class="sec-head" data-rv>
       <span class="eyebrow">Outcome</span>
-      <h2>修了の基準は、4つ。<br>3日目に、その場で確かめます。</h2>
+      <h2><span class="nb">修了の基準は、4つ。</span><br><span class="nb">3日目に、</span><span class="nb">その場で確かめます。</span></h2>
       <p>「受けて終わり」にしないために、できるようになったかどうかを研修の中で確認します。</p>
     </div>
     <div class="can-grid">
@@ -682,7 +765,7 @@ h1,h2,h3,h4{font-weight:700;line-height:1.3;letter-spacing:.005em}
     <div class="sec-head" data-rv>
       <p class="ghost" aria-hidden="true">PROGRAM</p>
       <span class="eyebrow">Program</span>
-      <h2>3日間で、決めて、つくって、<br>直して、回すところまで。</h2>
+      <h2><span class="nb">3日間で、決めて、</span><span class="nb">つくって、</span><br><span class="nb">直して、</span><span class="nb">回すところまで。</span></h2>
       <p>研修の日のあいだを1日ずつあけ、そのあいだに自社で撮影し、社員の方に動画を見てもらいます。</p>
     </div>
     <div class="days" data-rv>
@@ -735,7 +818,7 @@ h1,h2,h3,h4{font-weight:700;line-height:1.3;letter-spacing:.005em}
     <div class="sec-head" data-rv>
       <p class="ghost" aria-hidden="true">COST</p>
       <span class="eyebrow">Cost</span>
-      <h2>国の助成金で、<br>受講料の75%が助成されます。</h2>
+      <h2><span class="nb">国の助成金で、</span><br><span class="nb">受講料の75%が</span><span class="nb">助成されます。</span></h2>
       <p>厚生労働省の人材開発支援助成金（事業展開等リスキリング支援コース）を使うと、受講料40万円（税込）のうち約32.4万円が助成され、実質のご負担は1人7.6万円が目安です（中小企業が条件を満たした場合）。</p>
     </div>
     <div class="cost-grid">
@@ -780,7 +863,7 @@ h1,h2,h3,h4{font-weight:700;line-height:1.3;letter-spacing:.005em}
   <div class="wrap">
     <div class="sec-head" data-rv>
       <span class="eyebrow">Conditions</span>
-      <h2>助成金を受け取るための、4つの条件。</h2>
+      <h2><span class="nb">助成金を受け取るための、</span><span class="nb">4つの条件。</span></h2>
       <p>1つでも欠けると助成金は支給されません。お申し込みの前に、必ずご確認ください。</p>
     </div>
     <ol class="cond" data-rv>
@@ -803,7 +886,7 @@ h1,h2,h3,h4{font-weight:700;line-height:1.3;letter-spacing:.005em}
     <div class="sec-head" data-rv>
       <p class="ghost" aria-hidden="true">COMPANY</p>
       <span class="eyebrow">Company</span>
-      <h2>映像制作とSNS運用を、<br>仕事にしている会社です。</h2>
+      <h2><span class="nb">映像制作とSNS運用を、</span><br><span class="nb">仕事にしている会社です。</span></h2>
     </div>
     <div class="co-grid">
       <div data-rv>
@@ -862,7 +945,7 @@ h1,h2,h3,h4{font-weight:700;line-height:1.3;letter-spacing:.005em}
     <div class="cta-grid">
       <div data-rv>
         <span class="eyebrow">Free consultation</span>
-        <h2>まずは60分、<br>御社の場合を整理します。</h2>
+        <h2><span class="nb">まずは60分、</span><br><span class="nb">御社の場合を</span><span class="nb">整理します。</span></h2>
         <p class="cta-lead">オンラインで、担当者がお話を伺います。研修が合うかどうかも含めて、判断の材料をお渡しします。</p>
         <ul class="know">
           <li><span class="n">01</span><div><b>助成金の対象になりそうか</b><span>会社の規模・受講する方の雇用の形・時期から、条件を一緒に確認します。</span></div></li>
@@ -983,12 +1066,12 @@ h1,h2,h3,h4{font-weight:700;line-height:1.3;letter-spacing:.005em}
   /* スマホ下の帯：最初の画面を過ぎたら出し、フォームが見えているあいだは隠す */
   var dock = document.getElementById('dock');
   var hero = document.querySelector('.hero');
-  var consult = document.getElementById('consult');
+  var consult = document.getElementById('consultForm');
   if (dock && hero && consult && 'IntersectionObserver' in window) {
     var pastHero = false, onForm = false;
     var upd = function () { dock.classList.toggle('is-on', pastHero && !onForm); };
     new IntersectionObserver(function (es) { pastHero = !es[0].isIntersecting; upd(); }, { threshold: 0.05 }).observe(hero);
-    new IntersectionObserver(function (es) { onForm = es[0].isIntersecting; upd(); }, { threshold: 0.05 }).observe(consult);
+    new IntersectionObserver(function (es) { onForm = es[0].isIntersecting; upd(); }, { threshold: 0 }).observe(consult);
   }
 })();
 </script>
