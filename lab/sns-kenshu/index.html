@@ -1,0 +1,1147 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI動画内製化研修｜SNSの動画を、社員がつくり続けられる会社に｜株式会社CARASU</title>
+<meta name="description" content="企画・撮影・編集・分析までを3日間24時間で身につける、法人向けのSNS動画研修。人材開発支援助成金の条件を満たした中小企業は、受講料40万円に対して1人あたりの実質負担が約7.6万円の目安です。初回60分の無料相談を受け付けています。">
+<meta name="robots" content="noindex">
+<link rel="icon" href="https://carasu.jp/assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Noto+Sans+JP:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+<style>
+/* =====================================================================
+   AI動画内製化研修 ランディングページ（下書き）
+   配色・書体・角の立て方は carasu.jp の style.css と同じ決まり
+   （オフホワイト×黒・差し色なし・角丸ゼロ・Noto Sans JP＋Anton）
+   ===================================================================== */
+:root{
+  --bg:#f4f3ef; --bg-2:#ffffff; --bg-3:#eceae4; --bg-4:#e3e0d9; --ink:#0d0d0d;
+  --fg:#141312; --fg-2:#57554e; --fg-3:#716e66;
+  --line:rgba(20,19,18,.14); --line-2:rgba(20,19,18,.28);
+  --on-ink:#f4f3ef; --on-ink-2:#b9b6ad; --line-ink:rgba(244,243,239,.2);
+  --font-jp:'Noto Sans JP','Hiragino Sans','Yu Gothic',YuGothic,Meiryo,sans-serif;
+  --font-display:'Anton','Futura','Arial Narrow','Impact',sans-serif;
+  --pad:clamp(20px,5vw,64px);
+  --sec:clamp(72px,10vw,144px);
+  --header-h:68px;
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+*{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:calc(var(--header-h) + 16px)}
+body{font-family:var(--font-jp);font-size:16px;line-height:1.85;color:var(--fg);background:var(--bg);
+  font-feature-settings:"palt";letter-spacing:.01em;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,video,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+ul,ol{list-style:none}
+button{font:inherit;color:inherit;background:none;border:none;cursor:pointer}
+::selection{background:var(--ink);color:#fff}
+h1,h2,h3,h4{font-weight:700;line-height:1.3;letter-spacing:.005em}
+.wrap{width:100%;max-width:1200px;margin-inline:auto;padding-inline:var(--pad)}
+.sec{padding-block:var(--sec)}
+.sec--white{background:var(--bg-2)}
+.sec--ink{background:var(--ink);color:var(--on-ink)}
+.nb{display:inline-block}
+.num{font-family:var(--font-display);font-weight:400;letter-spacing:.01em;line-height:1}
+.eyebrow{display:inline-flex;align-items:center;gap:.8em;font-size:12px;font-weight:700;letter-spacing:.22em;text-transform:uppercase}
+.eyebrow::before{content:"";width:28px;height:1px;background:currentColor}
+.sec-head{max-width:820px;margin-bottom:clamp(36px,5vw,64px)}
+.sec-head h2{font-size:clamp(1.6rem,3.4vw,2.6rem);margin-top:18px}
+.sec-head p{margin-top:18px;color:var(--fg-2);font-size:clamp(.98rem,1.2vw,1.08rem)}
+.sec--ink .sec-head p{color:var(--on-ink-2)}
+.small{font-size:13px;line-height:1.75;color:var(--fg-3)}
+.sec--ink .small{color:var(--on-ink-2)}
+
+/* ボタン */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.9em;min-height:56px;padding:0 28px;
+  background:var(--ink);color:#fff;font-weight:700;font-size:15px;letter-spacing:.04em;border:1px solid var(--ink);
+  transition:background .25s var(--ease),color .25s var(--ease)}
+.btn .arr{transition:transform .25s var(--ease)}
+.btn:hover{background:transparent;color:var(--ink)}
+.btn:hover .arr{transform:translateX(4px)}
+.btn--lg{min-height:64px;padding:0 36px;font-size:16px}
+.btn--ghost{background:transparent;color:var(--ink)}
+.btn--ghost:hover{background:var(--ink);color:#fff}
+.btn--light{background:var(--on-ink);color:var(--ink);border-color:var(--on-ink)}
+.btn--light:hover{background:transparent;color:var(--on-ink)}
+.btn:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.sec--ink .btn:focus-visible{outline-color:var(--on-ink)}
+
+/* ヘッダー */
+.hd{position:fixed;inset:0 0 auto 0;z-index:50;height:var(--header-h);transition:background .3s var(--ease),border-color .3s var(--ease);border-bottom:1px solid transparent}
+.hd .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:24px;max-width:1360px}
+.hd-logo img{height:26px;width:auto}
+.hd-logo .lg-k{display:none}
+.hd-nav{display:flex;align-items:center;gap:28px;font-size:13px;font-weight:600}
+.hd-nav a:not(.btn){color:rgba(244,243,239,.78);transition:color .2s}
+.hd-nav a:not(.btn):hover{color:#fff}
+.hd .btn{min-height:42px;padding:0 20px;font-size:13px;background:var(--on-ink);color:var(--ink);border-color:var(--on-ink)}
+.hd .btn:hover{background:transparent;color:var(--on-ink)}
+.hd.is-solid{background:rgba(244,243,239,.95);border-bottom-color:var(--line)}
+.hd.is-solid .lg-w{display:none}
+.hd.is-solid .lg-k{display:block}
+.hd.is-solid .hd-nav a:not(.btn){color:var(--fg-2)}
+.hd.is-solid .hd-nav a:not(.btn):hover{color:var(--fg)}
+.hd.is-solid .btn{background:var(--ink);color:#fff;border-color:var(--ink)}
+.hd.is-solid .btn:hover{background:transparent;color:var(--ink)}
+@media(max-width:960px){.hd-nav a:not(.btn){display:none}}
+@media(max-width:480px){.hd-logo img{height:22px}.hd .btn{padding:0 14px;font-size:12px}}
+
+/* スマホの枠（端末の絵なので、ここだけ角を丸める） */
+.ph{background:#0b0b0b;border:1px solid rgba(244,243,239,.22);border-radius:30px;padding:7px;box-shadow:0 30px 70px rgba(0,0,0,.45)}
+.ph-in{position:relative;aspect-ratio:9/16;border-radius:24px;overflow:hidden;background:#1b1a19}
+.ph-in img,.ph-in video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ph-in video{opacity:0;transition:opacity .6s var(--ease)}
+.ph-in video.is-on{opacity:1}
+
+/* 最初の画面 */
+.hero{position:relative;background:var(--ink);color:var(--on-ink);padding-top:calc(var(--header-h) + clamp(36px,5vw,72px))}
+.hero::before{content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(rgba(244,243,239,.045) 1px,transparent 1px) 0 0/100% 88px,linear-gradient(90deg,rgba(244,243,239,.045) 1px,transparent 1px) 0 0/88px 100%;
+  -webkit-mask-image:radial-gradient(ellipse 70% 70% at 70% 35%,#000 20%,transparent 75%);mask-image:radial-gradient(ellipse 70% 70% at 70% 35%,#000 20%,transparent 75%)}
+.hero-word{position:absolute;right:-.04em;top:calc(var(--header-h) - 10px);font-family:var(--font-display);font-size:clamp(8rem,24vw,22rem);line-height:.8;color:transparent;-webkit-text-stroke:1px rgba(244,243,239,.1);pointer-events:none;user-select:none;white-space:nowrap}
+.hero-grid{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,4vw,64px);align-items:center}
+.hero .eyebrow{color:var(--on-ink);font-size:clamp(14px,1.35vw,18px);letter-spacing:.16em}
+.hero .eyebrow::before{width:36px}
+.hero h1{font-size:clamp(1.95rem,3.9vw,3.2rem);font-weight:900;line-height:1.22;margin-top:26px;letter-spacing:.01em}
+.hero h1 em{font-style:normal;background:var(--on-ink);color:var(--ink);padding:0 .14em;margin:0 .04em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.hero-lead{margin-top:26px;font-size:clamp(1rem,1.25vw,1.12rem);color:var(--on-ink-2);max-width:31em}
+.hero-cta{margin-top:36px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.hero-cta .btn--ghost{color:var(--on-ink);border-color:rgba(244,243,239,.4)}
+.hero-cta .btn--ghost:hover{background:var(--on-ink);color:var(--ink)}
+.hero-cta-note{margin-top:14px;font-size:13px;color:var(--on-ink-2)}
+.hero-phones{position:relative;aspect-ratio:1/1.03;width:100%;max-width:600px;margin-inline:auto}
+.hero-phones .ph{position:absolute}
+.hero-phones .ph--c{width:50%;left:25%;top:0;z-index:2}
+.hero-phones .ph--l{width:40%;left:-4%;top:16%;transform:rotate(-7deg);opacity:.92}
+.hero-phones .ph--r{width:40%;right:-4%;top:22%;transform:rotate(7deg);opacity:.92}
+.chip{position:absolute;z-index:3;display:inline-flex;align-items:center;gap:8px;background:var(--on-ink);color:var(--ink);font-size:12.5px;font-weight:700;padding:8px 12px;box-shadow:0 12px 30px rgba(0,0,0,.4);white-space:nowrap}
+.chip b{font-family:var(--font-display);font-weight:400;font-size:13px;color:var(--fg-3)}
+.chip--1{left:4%;top:4%}
+.chip--2{right:2%;top:10%}
+.chip--3{left:-2%;bottom:16%}
+.chip--4{right:4%;bottom:8%}
+.hero-credit{position:absolute;left:0;right:0;bottom:-26px;text-align:center;font-size:11px;color:rgba(244,243,239,.5)}
+@keyframes floaty{0%,100%{translate:0 0}50%{translate:0 -8px}}
+.hero-phones .ph--c{animation:floaty 7s ease-in-out infinite}
+.hero-phones .ph--l{animation:floaty 8s ease-in-out -2s infinite}
+.hero-phones .ph--r{animation:floaty 9s ease-in-out -4s infinite}
+@media(prefers-reduced-motion:reduce){.hero-phones .ph{animation:none}}
+
+/* 料金の帯（最初の画面の下に重ねる） */
+.hero-strip-wrap{position:relative;z-index:2;margin-top:clamp(56px,7vw,96px);transform:translateY(96px);margin-bottom:0}
+.strip{background:var(--bg-2);color:var(--fg);box-shadow:0 30px 80px rgba(13,13,13,.18)}
+.strip-l{padding:clamp(24px,3vw,40px);border-right:1px solid var(--line)}
+.strip-r{padding:clamp(24px,3vw,40px);display:flex;flex-direction:column;justify-content:center}
+.price-label{font-size:12px;font-weight:700;letter-spacing:.2em;color:var(--fg-3)}
+.price-row{display:flex;align-items:flex-end;gap:clamp(10px,1.6vw,22px);margin-top:10px;flex-wrap:wrap}
+.price-from{font-size:13px;color:var(--fg-2);padding-bottom:14px;line-height:1.5}
+.price-from s{display:block;font-size:clamp(1.3rem,2vw,1.7rem);font-weight:700;color:var(--fg-3);text-decoration-thickness:2px}
+.price-arrow{font-family:var(--font-display);font-size:28px;color:var(--fg-3);padding-bottom:16px}
+.price-main{display:flex;align-items:flex-end;gap:8px}
+.price-main .pre{font-size:15px;font-weight:900;padding-bottom:14px}
+.price-main .num{font-size:clamp(5rem,9vw,7.6rem)}
+.price-main .unit{font-size:clamp(1.3rem,2.2vw,1.8rem);font-weight:900;padding-bottom:10px}
+.price-main .per{font-size:13px;color:var(--fg-2);padding-bottom:14px}
+.bar{display:flex;height:16px;border:1px solid var(--line-2)}
+.bar i{display:block;height:100%}
+.bar .b1{width:75%;background:repeating-linear-gradient(135deg,rgba(20,19,18,.5) 0 2px,transparent 2px 7px)}
+.bar .b2{width:6%;background:repeating-linear-gradient(135deg,rgba(20,19,18,.28) 0 1px,transparent 1px 5px);border-left:1px solid var(--line-2)}
+.bar .b3{width:19%;background:var(--ink)}
+.bar-legend{display:grid;grid-template-columns:1fr auto;gap:6px 16px;margin-top:14px;font-size:13px}
+.bar-legend dt{color:var(--fg-2)}
+.bar-legend dd{text-align:right;font-weight:700}
+.bar-legend .tot{border-top:1px solid var(--line-2);padding-top:8px;margin-top:2px;color:var(--fg);font-weight:900}
+.strip .small{margin-top:14px;font-size:11.5px;line-height:1.7}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);background:var(--bg)}
+.facts li{padding:18px clamp(16px,3vw,40px) 20px;border-left:1px solid var(--line)}
+.facts li:first-child{border-left:0}
+.facts .k{font-size:11px;font-weight:700;letter-spacing:.16em;color:var(--fg-3)}
+.facts .v{margin-top:4px;font-size:clamp(.95rem,1.4vw,1.15rem);font-weight:700;line-height:1.5}
+.facts .v .num{font-size:2em;margin-right:.08em;position:relative;top:.05em}
+.mq.after-hero{padding-top:calc(96px + clamp(40px,5vw,64px))}
+@media(max-width:900px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-phones{max-width:460px;margin:8px auto 0}
+  .hero-phones .ph--l{left:0}.hero-phones .ph--r{right:0}
+  .strip{grid-template-columns:1fr}
+  .strip-l{border-right:0;border-bottom:1px solid var(--line)}
+}
+@media(max-width:640px){.facts{grid-template-columns:1fr}.facts li{border-left:0;border-top:1px solid var(--line);padding:14px 20px}.facts li:first-child{border-top:0}.chip{font-size:11px;padding:6px 9px}.price-arrow{display:none}}
+@media(max-width:560px){.hero-cta .btn{width:100%;padding:0 16px;font-size:15px;white-space:nowrap}}
+
+.hero-badge{display:block;width:fit-content;margin-top:22px;border:1px solid rgba(244,243,239,.55);padding:11px 18px;font-size:clamp(15px,1.5vw,20px);font-weight:700;line-height:1.55;color:var(--on-ink)}
+.hero-badge b{font-weight:900;font-size:1.3em;margin-right:3px;background:var(--on-ink);color:var(--ink);padding:0 .22em}
+.hero h1{margin-top:18px}
+.strip{display:block}
+.eqbox{padding:clamp(22px,3vw,40px) clamp(20px,3.4vw,48px)}
+.eq-head{font-size:clamp(1rem,1.6vw,1.3rem);font-weight:700;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.eq-head b{font-family:var(--font-display);font-weight:400;font-size:1.9em;line-height:1;margin:0 .06em;position:relative;top:.04em}
+.eq-tag{background:var(--ink);color:#fff;font-size:12px;font-weight:700;letter-spacing:.1em;padding:5px 12px}
+.eq{display:grid;grid-template-columns:auto auto auto auto 1fr;align-items:stretch;gap:clamp(8px,1.6vw,22px);margin-top:20px}
+.eq-i{display:flex;flex-direction:column;justify-content:flex-end;padding:14px 0}
+.eq-k{font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--fg-3)}
+.eq-v{font-size:clamp(1rem,1.8vw,1.4rem);font-weight:900;white-space:nowrap;line-height:1;margin-top:8px}
+.eq-v .num{font-size:clamp(2.6rem,5.4vw,4.6rem);margin-right:.06em}
+.eq-op{align-self:center;font-size:clamp(1.4rem,2.6vw,2.2rem);font-weight:900;color:var(--fg-3);padding-top:18px}
+.eq-i--res{background:var(--ink);color:var(--on-ink);padding:16px clamp(16px,2.4vw,32px);align-items:flex-start}
+.eq-i--res .eq-k{color:var(--on-ink-2)}
+.eq-i--res .eq-v{font-size:clamp(1.3rem,2.4vw,2rem)}
+.eq-i--res .eq-v .num{font-size:clamp(4.4rem,9vw,7.6rem)}
+.eqbox .small{margin-top:16px;font-size:11.5px;line-height:1.7}
+@media(max-width:760px){
+  .eq{grid-template-columns:1fr auto 1fr;gap:6px 10px}
+  .eq-op:nth-of-type(2){display:none}
+  .eq-i--res{grid-column:1/-1;margin-top:6px}
+  .eq-i--res .eq-v .num{font-size:5.4rem}
+}
+
+/* 強み */
+.why-top{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,80px);align-items:end}
+.why-num{display:flex;align-items:flex-end;gap:10px;margin-top:18px}
+.why-num .num{font-size:clamp(7rem,17vw,14rem);line-height:.82}
+.why-unit{font-size:clamp(1.3rem,2.6vw,2.2rem);font-weight:900;padding-bottom:.3em;white-space:nowrap}
+.why-cap{margin-top:14px;font-size:13px;font-weight:700;color:var(--fg-2);line-height:1.7}
+.why h2{font-size:clamp(1.5rem,3.1vw,2.5rem)}
+.why-lead{margin-top:20px;color:var(--fg-2);font-size:clamp(.98rem,1.2vw,1.08rem)}
+.why-pts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:clamp(36px,5vw,64px);border:1px solid var(--line-2)}
+.why-pts li{padding:clamp(20px,2.6vw,34px);border-left:1px solid var(--line-2)}
+.why-pts li:first-child{border-left:0;background:var(--ink);color:var(--on-ink)}
+.why-pts .n{font-family:var(--font-display);font-size:26px;color:var(--fg-3)}
+.why-pts li:first-child .n,.why-pts li:first-child p{color:var(--on-ink-2)}
+.why-pts h3{margin-top:10px;font-size:clamp(1.05rem,1.6vw,1.25rem);line-height:1.5}
+.why-pts p{margin-top:8px;font-size:14.5px;color:var(--fg-2)}
+@media(max-width:860px){.why-top{grid-template-columns:1fr;align-items:start}.why-pts{grid-template-columns:1fr}.why-pts li{border-left:0;border-top:1px solid var(--line-2)}.why-pts li:first-child{border-top:0}}
+
+/* 実績の社名が流れる帯 */
+.mq{overflow:hidden;border-block:1px solid var(--line);padding:22px 0;background:var(--bg)}
+.mq-head{font-size:11px;font-weight:700;letter-spacing:.2em;color:var(--fg-3);text-align:center;margin-bottom:14px}
+.mq-track{display:flex;gap:56px;width:max-content;animation:mq 46s linear infinite}
+.mq-track span{font-family:var(--font-display);font-size:clamp(1.3rem,2.4vw,2rem);letter-spacing:.04em;color:var(--fg);white-space:nowrap;opacity:.82}
+.mq-track span.jp{font-family:var(--font-jp);font-weight:900;letter-spacing:.06em;font-size:clamp(1.1rem,2vw,1.6rem);align-self:center}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.mq-track{animation:none}}
+
+/* 映像の帯（左に映像、右に文） */
+.band{background:var(--ink);color:var(--on-ink);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}
+.band-v{position:relative;aspect-ratio:16/9;overflow:hidden;background:#1b1a19}
+.band-v video,.band-v img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.band-v video{opacity:0;transition:opacity .8s var(--ease)}
+.band-v video.is-on{opacity:1}
+.band-v small{position:absolute;left:14px;bottom:12px;z-index:1;font-size:11px;letter-spacing:.06em;color:#fff;background:rgba(13,13,13,.6);padding:3px 9px}
+.band-t{display:flex;flex-direction:column;justify-content:center;padding:clamp(28px,4vw,64px)}
+.band .eyebrow{color:var(--on-ink-2)}
+.band p.big{margin-top:18px;font-size:clamp(1.5rem,2.7vw,2.4rem);font-weight:900;line-height:1.5}
+.band p.sub{margin-top:16px;color:var(--on-ink-2);font-size:clamp(.95rem,1.1vw,1.02rem)}
+@media(max-width:900px){.band{grid-template-columns:1fr}}
+
+/* 大きな英字の飾り */
+.ghost{font-family:var(--font-display);font-size:clamp(4.5rem,13vw,11rem);line-height:.85;color:transparent;-webkit-text-stroke:1px var(--line-2);letter-spacing:.01em;margin-bottom:-.18em;user-select:none;white-space:nowrap}
+.sec--ink .ghost{-webkit-text-stroke-color:var(--line-ink)}
+
+/* 写真の枠（撮影後に差し替える場所） */
+.shots{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:12px;margin-bottom:clamp(28px,4vw,48px)}
+.shot{position:relative;aspect-ratio:4/3;background:var(--bg-3);border:1px dashed var(--line-2);display:grid;place-items:center;text-align:center;overflow:hidden}
+.shot::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,rgba(20,19,18,.05) 0 1px,transparent 1px 12px)}
+.shot span{position:relative;font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--fg-3);line-height:1.8;padding:0 12px}
+.shot span b{display:block;font-family:var(--font-display);font-weight:400;font-size:18px;letter-spacing:.14em;color:var(--fg-2)}
+.shot--tall{aspect-ratio:4/5}
+@media(max-width:720px){.shots{grid-template-columns:1fr 1fr}.shots .shot:first-child{grid-column:1/-1;aspect-ratio:16/9}}
+
+/* 縦型動画の並び */
+.reel{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(8px,1.4vw,18px);margin-top:22px}
+.reel .ph{border-color:var(--line-2);box-shadow:0 18px 40px rgba(13,13,13,.16);border-radius:22px;padding:5px}
+.reel .ph-in{border-radius:17px}
+.reel .ph:nth-child(even){transform:translateY(22px)}
+@media(max-width:860px){.reel{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:28px}.reel .ph:nth-child(even){transform:none}}
+
+/* お悩み */
+.pains{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--line-2)}
+.pains li{padding:clamp(22px,3vw,36px) clamp(0px,2vw,32px) clamp(22px,3vw,36px) 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:start}
+.pains li:nth-child(even){padding-left:clamp(16px,3vw,40px);border-left:1px solid var(--line)}
+.pains .n{font-family:var(--font-display);font-size:28px;line-height:1.2;color:var(--fg-3)}
+.pains h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+.pains p{margin-top:8px;color:var(--fg-2);font-size:15px}
+.pains-close{margin-top:clamp(32px,4vw,56px);font-size:clamp(1.1rem,2vw,1.5rem);font-weight:700;line-height:1.7;max-width:30em}
+@media(max-width:720px){.pains{grid-template-columns:1fr}.pains li:nth-child(even){padding-left:0;border-left:0}}
+
+/* 比較表 */
+.tbl-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.cmp{width:100%;min-width:720px;border-collapse:collapse;font-size:15px}
+.cmp th,.cmp td{padding:18px 20px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+.cmp thead th{font-size:14px;border-bottom:1px solid var(--line-2);font-weight:700}
+.cmp tbody th{width:19%;font-weight:700;font-size:14px;color:var(--fg-2)}
+.cmp td{width:27%;color:var(--fg-2)}
+.cmp .us{background:var(--ink);color:var(--on-ink);border-bottom-color:var(--line-ink);font-weight:600}
+.cmp thead .us{font-size:15px}
+.cmp .mk{display:block;font-weight:700;color:var(--fg);margin-bottom:2px}
+.cmp .us .mk{color:var(--on-ink)}
+
+@media(max-width:760px){
+  .tbl-scroll{overflow:visible}
+  .cmp{min-width:0;display:block}
+  .cmp thead{display:none}
+  .cmp tbody,.cmp tr,.cmp th,.cmp td{display:block;width:auto}
+  .cmp tr{border-top:1px solid var(--line-2);padding:22px 0 6px}
+  .cmp tbody th{padding:0 0 12px;border:0;font-size:16px;color:var(--fg)}
+  .cmp td{padding:12px 14px;border:0;border-left:1px solid var(--line-2);margin-bottom:10px;font-size:14.5px}
+  .cmp td::before{display:block;font-size:11px;font-weight:700;letter-spacing:.1em;color:var(--fg-3);margin-bottom:4px}
+  .cmp td:nth-child(2)::before{content:"運用代行に任せ続ける"}
+  .cmp td:nth-child(3)::before{content:"動画教材・独学で学ぶ"}
+  .cmp td.us{border-left:0;padding:14px 16px}
+  .cmp td.us::before{content:"AI動画内製化研修";color:var(--on-ink-2)}
+}
+
+/* できるようになること */
+.can-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:clamp(32px,6vw,96px);align-items:center}
+.can li{display:grid;grid-template-columns:56px 1fr;gap:20px;padding:26px 0;border-top:1px solid var(--line-ink)}
+.can li:last-child{border-bottom:1px solid var(--line-ink)}
+.can .n{font-family:var(--font-display);font-size:34px;line-height:1.1;color:var(--on-ink-2)}
+.can h3{font-size:clamp(1.1rem,1.8vw,1.4rem)}
+.can p{margin-top:6px;color:var(--on-ink-2);font-size:15px}
+.phone{width:min(280px,72vw);margin-inline:auto;border:1px solid var(--line-ink);padding:12px;background:#161514}
+.phone-screen{aspect-ratio:9/16;background:#262422;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end}
+.phone-screen::before{content:"";position:absolute;inset:0;background:
+  linear-gradient(180deg,rgba(13,13,13,0) 45%,rgba(13,13,13,.78) 100%),
+  repeating-linear-gradient(135deg,rgba(244,243,239,.05) 0 1px,transparent 1px 14px)}
+.phone-tag{position:absolute;top:14px;left:14px;font-size:10px;font-weight:700;letter-spacing:.16em;border:1px solid var(--line-ink);padding:3px 8px;color:var(--on-ink-2)}
+.phone-play{position:absolute;top:38%;left:50%;width:54px;height:54px;transform:translate(-50%,-50%);border:1px solid rgba(244,243,239,.5);display:grid;place-items:center}
+.phone-play::after{content:"";border-left:14px solid var(--on-ink);border-top:9px solid transparent;border-bottom:9px solid transparent;margin-left:4px}
+.phone-cap{position:relative;padding:0 16px 16px;font-weight:900;font-size:19px;line-height:1.45}
+.phone-cap span{background:var(--on-ink);color:var(--ink);padding:1px 7px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.tl{position:relative;display:grid;grid-template-columns:3fr 7fr 3fr 2fr;gap:2px;padding:0 12px 14px}
+.tl i{display:block;height:5px;background:rgba(244,243,239,.35)}
+.tl i:first-child{background:var(--on-ink)}
+.phone-rows{margin-top:12px;font-size:11px;color:var(--on-ink-2);display:grid;gap:5px}
+.phone-rows div{display:grid;grid-template-columns:54px 1fr;gap:8px;border-top:1px solid var(--line-ink);padding-top:5px}
+.phone-rows b{color:var(--on-ink);font-weight:700}
+.mock-note{margin-top:14px;text-align:center;font-size:11px;color:var(--on-ink-2)}
+@media(max-width:860px){.can-grid{grid-template-columns:1fr}}
+
+/* 3日間の流れ */
+.days{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.56fr) minmax(0,1fr) minmax(0,.56fr) minmax(0,1fr);gap:0;border:1px solid var(--line-2)}
+.day{padding:clamp(20px,2.4vw,32px);border-left:1px solid var(--line-2);background:var(--bg-2)}
+.day:first-child{border-left:0}
+.day--gap{background:transparent;border-left-style:dashed}
+.day--gap + .day{border-left-style:dashed}
+.day .lbl{display:flex;align-items:baseline;gap:10px}
+.day .lbl .num{font-size:clamp(2.4rem,4vw,3.4rem)}
+.day .lbl span{font-size:13px;font-weight:700}
+.day .hrs{display:inline-block;margin-top:14px;font-size:11px;font-weight:700;letter-spacing:.1em;background:var(--ink);color:#fff;padding:3px 9px}
+.day--gap .hrs{background:transparent;color:var(--fg-2);border:1px solid var(--line-2)}
+.day h3{margin-top:14px;font-size:clamp(1rem,1.5vw,1.2rem);line-height:1.5}
+.day ul{margin-top:14px;font-size:14px;color:var(--fg-2);display:grid;gap:6px}
+.day ul li{padding-left:14px;position:relative}
+.day ul li::before{content:"";position:absolute;left:0;top:.85em;width:6px;height:1px;background:var(--fg-2)}
+.day--gap .gl{font-size:12px;font-weight:700;letter-spacing:.14em;color:var(--fg-3)}
+.day--gap h3{font-size:1rem}
+.days-note{margin-top:20px}
+.alt{margin-top:clamp(32px,4vw,48px);display:grid;grid-template-columns:auto 1fr;gap:clamp(16px,3vw,40px);align-items:center;border-top:1px solid var(--line-2);padding-top:28px}
+.alt b{font-size:13px;letter-spacing:.14em}
+.alt p{color:var(--fg-2);font-size:15px}
+@media(max-width:980px){
+  .days{grid-template-columns:1fr}
+  .day{border-left:0;border-top:1px solid var(--line-2)}
+  .day:first-child{border-top:0}
+  .day--gap,.day--gap + .day{border-top-style:dashed}
+  .alt{grid-template-columns:1fr}
+}
+
+/* 残るもの */
+.keep{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line-2);border-left:1px solid var(--line)}
+.keep li{padding:24px 20px 26px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.keep .n{font-size:11px;font-weight:700;letter-spacing:.16em;color:var(--fg-3)}
+.keep h3{margin-top:10px;font-size:1.05rem}
+.keep p{margin-top:6px;font-size:13.5px;color:var(--fg-2);line-height:1.7}
+@media(max-width:900px){.keep{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.keep{grid-template-columns:1fr}}
+
+/* 研修後30日 */
+.after-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,6vw,96px);align-items:start}
+.after-big{display:flex;align-items:flex-end;gap:14px;flex-wrap:wrap}
+.after-big .num{font-size:clamp(6rem,14vw,11rem)}
+.after-big span{font-size:clamp(1.1rem,2vw,1.5rem);font-weight:900;padding-bottom:18px;line-height:1.5}
+.steps li{display:grid;grid-template-columns:92px 1fr;gap:20px;padding:22px 0;border-top:1px solid var(--line-ink)}
+.steps li:last-child{border-bottom:1px solid var(--line-ink)}
+.steps .when{font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--on-ink-2);padding-top:4px}
+.steps h3{font-size:1.1rem}
+.steps p{margin-top:4px;font-size:14.5px;color:var(--on-ink-2)}
+@media(max-width:860px){.after-grid{grid-template-columns:1fr}.steps li{grid-template-columns:72px 1fr}}
+
+/* 費用 */
+.cost-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:start}
+.cost-box{border:1px solid var(--line-2);padding:clamp(22px,3vw,36px);background:var(--bg)}
+.cost-box h3{font-size:14px;letter-spacing:.1em}
+.cost-main{display:flex;align-items:flex-end;gap:10px;margin-top:10px;flex-wrap:wrap}
+.cost-main .num{font-size:clamp(4rem,8vw,6rem)}
+.cost-main b{font-size:1.4rem;font-weight:900;padding-bottom:8px}
+.cost-main span{font-size:13px;color:var(--fg-2);padding-bottom:12px}
+.bar--dark{border-color:var(--line-2)}
+.bar--dark .b1{background:repeating-linear-gradient(135deg,rgba(20,19,18,.5) 0 2px,transparent 2px 7px)}
+.bar--dark .b2{background:repeating-linear-gradient(135deg,rgba(20,19,18,.28) 0 1px,transparent 1px 5px);border-left-color:var(--line-2)}
+.bar--dark .b3{background:var(--ink)}
+.calc{margin-top:18px;font-size:14px}
+.calc div{display:grid;grid-template-columns:1fr auto;gap:16px;padding:9px 0;border-top:1px solid var(--line)}
+.calc dt{color:var(--fg-2)}
+.calc dd{font-weight:700;white-space:nowrap}
+.calc .tot{border-top:1px solid var(--line-2)}
+.calc .tot dt,.calc .tot dd{color:var(--fg);font-weight:900;font-size:16px}
+.ppl{width:100%;border-collapse:collapse;font-size:15px}
+.ppl caption{text-align:left;font-size:14px;font-weight:700;letter-spacing:.1em;padding-bottom:14px}
+.ppl th,.ppl td{padding:14px 8px;border-bottom:1px solid var(--line);text-align:right}
+.ppl th:first-child,.ppl td:first-child{text-align:left;padding-left:0}
+.ppl thead th{font-size:12px;color:var(--fg-3);font-weight:600;border-bottom:1px solid var(--line-2);white-space:nowrap}
+.ppl tbody td:nth-child(2){font-weight:900;font-size:clamp(1.15rem,2vw,1.5rem);white-space:nowrap}
+.ppl tbody td:nth-child(3){color:var(--fg-2);white-space:nowrap}
+.pay{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:clamp(36px,5vw,56px);border:1px solid var(--line-2)}
+.pay li{padding:22px 22px 24px;border-left:1px solid var(--line-2);position:relative}
+.pay li:first-child{border-left:0}
+.pay .n{font-family:var(--font-display);font-size:22px;color:var(--fg-3)}
+.pay h3{margin-top:6px;font-size:1.02rem}
+.pay p{margin-top:4px;font-size:13.5px;color:var(--fg-2);line-height:1.7}
+.cost-notes{margin-top:20px;display:grid;gap:6px}
+@media(max-width:900px){.cost-grid{grid-template-columns:1fr}}
+@media(max-width:720px){.pay{grid-template-columns:1fr}.pay li{border-left:0;border-top:1px solid var(--line-2)}.pay li:first-child{border-top:0}}
+
+/* 助成金の条件 */
+.cond{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--line-2);background:var(--bg-2)}
+.cond li{padding:24px 22px 28px;border-left:1px solid var(--line)}
+.cond li:first-child{border-left:0}
+.cond .num{font-size:40px;color:var(--fg-3)}
+.cond h3{margin-top:14px;font-size:1.05rem;line-height:1.5}
+.cond p{margin-top:8px;font-size:13.5px;color:var(--fg-2);line-height:1.7}
+.honest{margin-top:clamp(28px,4vw,48px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid var(--line-2)}
+.honest div{padding:24px clamp(12px,2vw,28px) 0 0}
+.honest div + div{padding-left:clamp(12px,2vw,28px);border-left:1px solid var(--line)}
+.honest h3{font-size:1rem}
+.honest p{margin-top:8px;font-size:14px;color:var(--fg-2)}
+@media(max-width:900px){.cond{grid-template-columns:repeat(2,minmax(0,1fr))}.cond li:nth-child(3){border-left:0}.cond li:nth-child(n+3){border-top:1px solid var(--line)}}
+@media(max-width:720px){.honest{grid-template-columns:1fr}.honest div + div{padding-left:0;border-left:0;border-top:1px solid var(--line);margin-top:24px}}
+@media(max-width:480px){.cond{grid-template-columns:1fr}.cond li{border-left:0}.cond li + li{border-top:1px solid var(--line)}}
+
+/* 会社 */
+.co-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:start}
+.co-lead{font-size:clamp(1.25rem,2.4vw,1.9rem);font-weight:700;line-height:1.6}
+.co-text{margin-top:22px;color:var(--fg-2)}
+.co-tbl{width:100%;border-collapse:collapse;font-size:14.5px;border-top:1px solid var(--line-2)}
+.co-tbl th,.co-tbl td{padding:14px 0;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.co-tbl th{width:7.5em;font-weight:600;color:var(--fg-3);font-size:13px}
+.works{margin-top:clamp(40px,5vw,72px)}
+.works-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line-2);padding-top:22px}
+.works-head h3{font-size:13px;letter-spacing:.18em}
+.works-head a{font-size:13px;font-weight:700;border-bottom:1px solid var(--ink);padding-bottom:2px}
+.works-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px}
+.work{background:var(--ink)}
+.work video{width:100%;aspect-ratio:16/9;object-fit:cover;background:#1b1a19}
+.work figcaption{display:flex;justify-content:space-between;gap:10px;padding:10px 12px;color:var(--on-ink);font-size:12px;font-weight:700;letter-spacing:.06em}
+.work figcaption span{color:var(--on-ink-2);font-weight:500}
+@media(max-width:860px){.co-grid{grid-template-columns:1fr}}
+@media(max-width:640px){.works-grid{grid-template-columns:1fr}}
+
+.teach{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center;margin-top:clamp(40px,5vw,72px);border-top:1px solid var(--line-2);padding-top:clamp(28px,4vw,48px)}
+.teach h3{font-size:13px;letter-spacing:.18em}
+.teach p.t{margin-top:14px;font-size:clamp(1.1rem,1.9vw,1.45rem);font-weight:700;line-height:1.7}
+.teach p.d{margin-top:12px;color:var(--fg-2);font-size:15px}
+@media(max-width:720px){.teach{grid-template-columns:1fr}.teach .shot{max-width:260px}}
+
+/* 流れ */
+.flow{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border-top:1px solid var(--line-2)}
+.flow li{padding:22px 16px 0 0;position:relative}
+.flow li + li{padding-left:16px;border-left:1px solid var(--line)}
+.flow .num{font-size:30px;color:var(--fg-3)}
+.flow h3{margin-top:10px;font-size:1rem;line-height:1.5}
+.flow p{margin-top:6px;font-size:13px;color:var(--fg-2);line-height:1.7}
+.flow .now{display:inline-block;margin-top:10px;font-size:11px;font-weight:700;letter-spacing:.08em;background:var(--ink);color:#fff;padding:2px 8px}
+@media(max-width:980px){.flow{grid-template-columns:repeat(3,minmax(0,1fr))}.flow li:nth-child(4){padding-left:0;border-left:0}.flow li:nth-child(n+4){margin-top:24px;border-top:1px solid var(--line)}}
+@media(max-width:560px){.flow{grid-template-columns:1fr}.flow li,.flow li + li{padding:20px 0 0;border-left:0}.flow li + li{margin-top:20px;border-top:1px solid var(--line)}}
+
+/* よくある質問 */
+.faq{border-top:1px solid var(--line-2);max-width:920px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:auto 1fr auto;gap:18px;align-items:start;padding:22px 0;font-weight:700;font-size:clamp(1rem,1.4vw,1.1rem)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .q{font-family:var(--font-display);font-size:20px;color:var(--fg-3);line-height:1.5}
+.faq summary .pm{width:16px;height:16px;position:relative;margin-top:.5em}
+.faq summary .pm::before,.faq summary .pm::after{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:var(--ink);transition:transform .25s var(--ease)}
+.faq summary .pm::after{transform:rotate(90deg)}
+.faq details[open] summary .pm::after{transform:rotate(0)}
+.faq .a{padding:0 34px 24px 38px;color:var(--fg-2);font-size:15px}
+
+/* 相談フォーム */
+.cta-grid{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:clamp(32px,6vw,88px);align-items:start}
+.cta h2{font-size:clamp(1.7rem,3.6vw,2.8rem);margin-top:18px}
+.cta-lead{margin-top:20px;color:var(--on-ink-2)}
+.know{margin-top:32px;border-top:1px solid var(--line-ink)}
+.know li{display:grid;grid-template-columns:40px 1fr;gap:14px;padding:18px 0;border-bottom:1px solid var(--line-ink)}
+.know .n{font-family:var(--font-display);font-size:22px;color:var(--on-ink-2)}
+.know b{display:block;font-size:1.02rem}
+.know span{display:block;margin-top:2px;font-size:14px;color:var(--on-ink-2)}
+.cta-assure{margin-top:24px;font-size:14px;color:var(--on-ink-2)}
+.form{background:var(--bg);color:var(--fg);padding:clamp(22px,3.4vw,44px)}
+.form h3{font-size:1.25rem}
+.form-sub{margin-top:6px;font-size:13.5px;color:var(--fg-2)}
+.fields{margin-top:24px;display:grid;grid-template-columns:1fr 1fr;gap:18px 16px}
+.field{display:grid;gap:7px}
+.field--full{grid-column:1/-1}
+.field label{font-size:13px;font-weight:700}
+.req{display:inline-block;margin-left:6px;font-size:10px;font-weight:700;letter-spacing:.06em;background:var(--ink);color:#fff;padding:1px 6px;vertical-align:1px}
+.opt{display:inline-block;margin-left:6px;font-size:10px;font-weight:700;letter-spacing:.06em;border:1px solid var(--line-2);color:var(--fg-2);padding:0 5px;vertical-align:1px}
+.field input,.field select,.field textarea{width:100%;font:inherit;font-size:16px;color:var(--fg);background:#fff;border:1px solid var(--line-2);border-radius:0;padding:13px 14px;min-height:50px;appearance:none;-webkit-appearance:none}
+.field select{background-image:linear-gradient(45deg,transparent 50%,var(--ink) 50%),linear-gradient(135deg,var(--ink) 50%,transparent 50%);background-position:calc(100% - 20px) 22px,calc(100% - 14px) 22px;background-size:6px 6px;background-repeat:no-repeat;padding-right:40px}
+.field textarea{min-height:104px;resize:vertical;line-height:1.7}
+.field input::placeholder,.field textarea::placeholder{color:#a5a299}
+.agree{grid-column:1/-1;display:flex;gap:10px;align-items:flex-start;font-size:14px}
+.agree input{width:20px;height:20px;margin-top:4px;accent-color:var(--ink);flex:none}
+.agree a{text-decoration:underline;text-underline-offset:.18em}
+.form .btn{width:100%;margin-top:22px}
+.form-note{margin-top:14px;font-size:12.5px;color:var(--fg-3);line-height:1.75}
+.form-note a{text-decoration:underline}
+#formMsg{display:none;margin-top:20px;padding:16px 18px;border:1px solid var(--ink);background:rgba(20,19,18,.055);font-size:14px}
+#formMsg .btn{width:auto;min-height:44px;margin:0 8px 8px 0;padding:0 18px;font-size:13px}
+.trap{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+@media(max-width:900px){.cta-grid{grid-template-columns:1fr}}
+@media(max-width:560px){.fields{grid-template-columns:1fr}}
+
+/* フッター */
+.ft{background:var(--bg);border-top:1px solid var(--line);padding:48px 0 110px}
+.ft .wrap{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;align-items:flex-end}
+.ft img{height:28px;width:auto}
+.ft address{font-style:normal;font-size:13px;color:var(--fg-2);margin-top:16px;line-height:1.9}
+.ft-links{display:flex;gap:22px;font-size:13px;flex-wrap:wrap}
+.ft-links a{border-bottom:1px solid var(--line-2)}
+.ft small{display:block;margin-top:14px;font-size:12px;color:var(--fg-3)}
+.ft-legal{flex-basis:100%;border-top:1px solid var(--line);padding-top:20px;margin-top:8px}
+
+/* 画面下に付く申し込みの帯（スマホ） */
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--ink);padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+  display:none;gap:12px;align-items:center;justify-content:space-between;transform:translateY(110%);transition:transform .35s var(--ease)}
+.dock.is-on{transform:none}
+.dock p{color:var(--on-ink);font-size:11px;line-height:1.5;font-weight:600;white-space:nowrap}
+.dock p b{font-size:15px}
+.dock .btn{min-height:46px;padding:0 16px;font-size:13px;white-space:nowrap}
+@media(max-width:860px){.dock{display:flex}}
+@media(min-width:861px){.ft{padding-bottom:48px}}
+
+/* ふわっと出す（動きを減らす設定の人には出さない） */
+[data-rv]{opacity:0;transform:translateY(14px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+[data-rv].is-in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){[data-rv]{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+.no-js [data-rv]{opacity:1;transform:none}
+</style>
+</head>
+
+<!-- ★フォームの送信先。carasu.jp のお問い合わせフォームと同じ受け取り口・同じ形で送る。
+     空にすると、送信の代わりにメールで送る予備手段へ自動で切り替わる（入力は捨てない）。 -->
+<body class="no-js"
+      data-form-endpoint="https://script.google.com/macros/s/AKfycbyGjeTH3shwbfIrd4m-i-NqGj39kG49FO9cWdPIOuoKFg1d9VfEGFjgOEZ6n6xxTcmVKg/exec"
+      data-form-to="info@carasu.jp"
+      data-form-tel="03-6844-4513">
+
+<header class="hd" id="hd">
+  <div class="wrap">
+    <a class="hd-logo" href="https://carasu.jp/" aria-label="株式会社CARASU"><img class="lg-w" src="https://carasu.jp/assets/img/logo-white.png" alt="CARASU" width="82" height="26"><img class="lg-k" src="https://carasu.jp/assets/img/logo-black.png" alt="" width="82" height="26"></a>
+    <nav class="hd-nav" aria-label="ページ内の移動">
+      <a href="#why">選ばれる理由</a>
+      <a href="#program">研修の流れ</a>
+      <a href="#cost">費用と助成金</a>
+      <a href="#about">会社について</a>
+      <a href="#faq">よくある質問</a>
+      <a class="btn" href="#consult">60分の無料相談 <span class="arr" aria-hidden="true">→</span></a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- ================= 最初の画面 ================= -->
+<section class="hero">
+  <span class="hero-word" aria-hidden="true">IN-HOUSE</span>
+  <div class="wrap" style="max-width:1320px">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow">法人向け ／ AI動画内製化研修</span>
+        <p class="hero-badge"><b>累計150社以上</b>の映像制作・SNS運用を手がけるプロが教える</p>
+        <h1><span class="nb">SNS動画を、</span><span class="nb"><em>プロの視点で。</em></span><br><span class="nb">社員がつくれる会社に。</span></h1>
+        <p class="hero-lead">企画・撮影・編集・分析までを、3日間・24時間で。国の助成金（人材開発支援助成金）で、受講料の75%が助成されます。</p>
+        <div class="hero-cta">
+          <a class="btn btn--lg btn--light" href="#consult">初回60分の無料相談を申し込む <span class="arr" aria-hidden="true">→</span></a>
+          <a class="btn btn--lg btn--ghost" href="#cost">費用と助成金を見る</a>
+        </div>
+        <p class="hero-cta-note">オンラインで実施します。助成金の対象になりそうかも、その場で一緒に確認します。</p>
+      </div>
+      <div class="hero-phones">
+        <figure class="ph ph--l"><div class="ph-in"><img src="https://pub-7e316d856046464da0a9c4af67174676.r2.dev/food-08-poster.jpg" alt="CARASUが制作した縦型動画" loading="lazy" decoding="async"><video class="js-loop" muted loop playsinline preload="none" disablepictureinpicture controlslist="nodownload noplaybackrate noremoteplayback" data-src="https://pub-7e316d856046464da0a9c4af67174676.r2.dev/food-08-preview.mp4"></video></div></figure>
+        <figure class="ph ph--c"><div class="ph-in"><img src="https://pub-7e316d856046464da0a9c4af67174676.r2.dev/jtb-05-poster.jpg" alt="CARASUが制作した縦型動画" loading="lazy" decoding="async"><video class="js-loop" muted loop playsinline preload="none" disablepictureinpicture controlslist="nodownload noplaybackrate noremoteplayback" data-src="https://pub-7e316d856046464da0a9c4af67174676.r2.dev/jtb-05-preview.mp4"></video></div></figure>
+        <figure class="ph ph--r"><div class="ph-in"><img src="https://pub-7e316d856046464da0a9c4af67174676.r2.dev/food-02-poster.jpg" alt="CARASUが制作した縦型動画" loading="lazy" decoding="async"><video class="js-loop" muted loop playsinline preload="none" disablepictureinpicture controlslist="nodownload noplaybackrate noremoteplayback" data-src="https://pub-7e316d856046464da0a9c4af67174676.r2.dev/food-02-preview.mp4"></video></div></figure>
+        <span class="chip chip--1"><b>01</b>企画</span>
+        <span class="chip chip--2"><b>02</b>撮影</span>
+        <span class="chip chip--3"><b>03</b>編集</span>
+        <span class="chip chip--4"><b>04</b>分析</span>
+        <p class="hero-credit">画面の映像は、CARASUが制作した縦型動画です。</p>
+      </div>
+    </div>
+  </div>
+  <div class="wrap hero-strip-wrap">
+    <div class="strip">
+      <div class="eqbox">
+        <p class="eq-head"><span class="eq-tag">国の助成金を活用</span>受講料の<b>75%</b>が助成されます</p>
+        <div class="eq" role="img" aria-label="受講料40万円から、国の助成金32.4万円を引いて、実質7.6万円">
+          <div class="eq-i"><span class="eq-k">受講料（税込）</span><span class="eq-v"><span class="num">40</span>万円</span></div>
+          <span class="eq-op" aria-hidden="true">−</span>
+          <div class="eq-i"><span class="eq-k">国からの助成</span><span class="eq-v"><span class="num">32.4</span>万円</span></div>
+          <span class="eq-op" aria-hidden="true">＝</span>
+          <div class="eq-i eq-i--res"><span class="eq-k">実質のご負担（1人）</span><span class="eq-v"><span class="num">7.6</span>万円</span></div>
+        </div>
+        <p class="small">助成の内訳：受講料の助成30万円（75%）＋研修時間の賃金の助成2.4万円。中小企業が人材開発支援助成金（事業展開等リスキリング支援コース）の条件を満たした場合の目安です。支給は労働局の審査で決まります。受講料は先にお支払いいただき、助成金は研修のあとに支給されます。</p>
+      </div>
+      <ul class="facts">
+        <li><p class="k">期間</p><p class="v"><span class="num">3</span>日間・24時間</p></li>
+        <li><p class="k">修了の目安</p><p class="v">15秒の動画を一人で<span class="num">60</span>分</p></li>
+        <li><p class="k">研修のあと</p><p class="v">30日間で<span class="num">8</span>本を投稿</p></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 実績の社名 ================= -->
+<div class="mq after-hero" aria-label="映像制作の実績（一部）">
+  <p class="mq-head">CARASUの映像制作の実績（一部）</p>
+  <div class="mq-track" aria-hidden="true"><span>BEEDEN</span><span>ALPHA INDUSTRIES</span><span>BLACK FLYS</span><span>ASTON MARTIN</span><span>COCA-COLA</span><span>LAMBORGHINI</span><span>UNIVERSAL OVERALL</span><span>FRANTZ</span><span>MACARON</span><span>LACOTAN</span><span class="jp">湯沢高原</span><span>BEEDEN</span><span>ALPHA INDUSTRIES</span><span>BLACK FLYS</span><span>ASTON MARTIN</span><span>COCA-COLA</span><span>LAMBORGHINI</span><span>UNIVERSAL OVERALL</span><span>FRANTZ</span><span>MACARON</span><span>LACOTAN</span><span class="jp">湯沢高原</span></div>
+</div>
+
+<!-- ================= CARASUの強み ================= -->
+<section class="sec sec--white why" id="why">
+  <div class="wrap">
+    <div class="why-top">
+      <div data-rv>
+        <span class="eyebrow">Why CARASU</span>
+        <p class="why-num"><span class="num">150</span><span class="why-unit">社以上</span></p>
+        <p class="why-cap">映像制作・SNSアカウント運用の<br>累計の支援社数</p>
+      </div>
+      <div data-rv>
+        <h2><span class="nb">150社以上の現場で</span><span class="nb">磨いた型を、</span><br><span class="nb">プロの視点で</span><span class="nb">そのまま教えます。</span></h2>
+        <p class="why-lead">CARASUは、累計150社以上の企業の映像制作とSNSアカウント運用を手がけてきました。伸びる動画と、止まってしまうアカウントの違いを、日々の運用で見ています。その目線で、御社の動画を1本ずつ見ます。</p>
+      </div>
+    </div>
+    <ol class="why-pts" data-rv>
+      <li><span class="n">01</span><h3>現場で使っている「型」で教える</h3><p>冒頭3秒のつかみ、15秒の構成、文字の量。運用の現場で結果を見てきた型を、御社の題材に当てはめます。</p></li>
+      <li><span class="n">02</span><h3>プロが、1人ずつ添削する</h3><p>つくった動画を講師が見て、直す場所を秒数と手順で示します。自分では気づけない点が分かります。</p></li>
+      <li><span class="n">03</span><h3>つくり方だけでなく、続け方まで</h3><p>投稿の予定、社内の承認の流れ、数字の見方。アカウントを預かってきた会社だから、続く仕組みまで渡せます。</p></li>
+    </ol>
+    <div class="works" data-rv>
+      <div class="works-head">
+        <h3>CARASUが制作した縦型動画（一部）</h3>
+        <a href="https://carasu.jp/works.html" target="_blank" rel="noopener">すべての実績を見る →</a>
+      </div>
+      <div class="reel"><figure class="ph "><div class="ph-in"><img src="https://pub-7e316d856046464da0a9c4af67174676.r2.dev/jtb-01-poster.jpg" alt="CARASUが制作した縦型動画" loading="lazy" decoding="async"><video class="js-loop" muted loop playsinline preload="none" disablepictureinpicture controlslist="nodownload noplaybackrate noremoteplayback" data-src="https://pub-7e316d856046464da0a9c4af67174676.r2.dev/jtb-01-preview.mp4"></video></div></figure><figure class="ph "><div class="ph-in"><img src="https://pub-7e316d856046464da0a9c4af67174676.r2.dev/food-01-poster.jpg" alt="CARASUが制作した縦型動画" loading="lazy" decoding="async"><video class="js-loop" muted loop playsinline preload="none" disablepictureinpicture controlslist="nodownload noplaybackrate noremoteplayback" data-src="https://pub-7e316d856046464da0a9c4af67174676.r2.dev/food-01-preview.mp4"></video></div></figure><figure class="ph "><div class="ph-in"><img src="https://pub-7e316d856046464da0a9c4af67174676.r2.dev/food-09-poster.jpg" alt="CARASUが制作した縦型動画" loading="lazy" decoding="async"><video class="js-loop" muted loop playsinline preload="none" disablepictureinpicture controlslist="nodownload noplaybackrate noremoteplayback" data-src="https://pub-7e316d856046464da0a9c4af67174676.r2.dev/food-09-preview.mp4"></video></div></figure><figure class="ph "><div class="ph-in"><img src="https://pub-7e316d856046464da0a9c4af67174676.r2.dev/jtb-03-poster.jpg" alt="CARASUが制作した縦型動画" loading="lazy" decoding="async"><video class="js-loop" muted loop playsinline preload="none" disablepictureinpicture controlslist="nodownload noplaybackrate noremoteplayback" data-src="https://pub-7e316d856046464da0a9c4af67174676.r2.dev/jtb-03-preview.mp4"></video></div></figure><figure class="ph "><div class="ph-in"><img src="https://pub-7e316d856046464da0a9c4af67174676.r2.dev/food-03-poster.jpg" alt="CARASUが制作した縦型動画" loading="lazy" decoding="async"><video class="js-loop" muted loop playsinline preload="none" disablepictureinpicture controlslist="nodownload noplaybackrate noremoteplayback" data-src="https://pub-7e316d856046464da0a9c4af67174676.r2.dev/food-03-preview.mp4"></video></div></figure><figure class="ph "><div class="ph-in"><img src="https://pub-7e316d856046464da0a9c4af67174676.r2.dev/food-10-poster.jpg" alt="CARASUが制作した縦型動画" loading="lazy" decoding="async"><video class="js-loop" muted loop playsinline preload="none" disablepictureinpicture controlslist="nodownload noplaybackrate noremoteplayback" data-src="https://pub-7e316d856046464da0a9c4af67174676.r2.dev/food-10-preview.mp4"></video></div></figure></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= できるようになること ================= -->
+<section class="sec sec--ink">
+  <div class="wrap">
+    <div class="sec-head" data-rv>
+      <span class="eyebrow">Outcome</span>
+      <h2>修了の基準は、4つ。<br>3日目に、その場で確かめます。</h2>
+      <p>「受けて終わり」にしないために、できるようになったかどうかを研修の中で確認します。</p>
+    </div>
+    <div class="can-grid">
+      <ol class="can" data-rv>
+        <li><span class="n">01</span><div><h3>一人で、15秒の動画を60分以内につくれる</h3><p>自社のテンプレートを使い、時間を測って確かめます。</p></div></li>
+        <li><span class="n">02</span><div><h3>7つの項目で、動画の出来を自分で点検できる</h3><p>冒頭3秒・文字の量・声など、講師と同じ物差しで見られるようになります。</p></div></li>
+        <li><span class="n">03</span><div><h3>数字を見て、直す場所を決められる</h3><p>どこで見るのをやめられたかを読み取り、直す1か所を選びます。</p></div></li>
+        <li><span class="n">04</span><div><h3>研修後30日の運用計画を、自分でつくれる</h3><p>投稿の予定・社内の承認の流れ・役割を1枚にまとめます。</p></div></li>
+      </ol>
+      <div data-rv>
+        <div class="phone" aria-hidden="true">
+          <div class="phone-screen">
+            <span class="phone-tag">0:00 – 0:03</span>
+            <span class="phone-play"></span>
+            <p class="phone-cap"><span>1日で終わる</span><br><span>って本当？</span></p>
+            <div class="tl"><i></i><i></i><i></i><i></i></div>
+          </div>
+          <div class="phone-rows">
+            <div><b>0–3秒</b><span>つかみ：職人が問いかける</span></div>
+            <div><b>3–10秒</b><span>本題：着工から完成まで</span></div>
+            <div><b>10–13秒</b><span>結果：暖かい脱衣所</span></div>
+            <div><b>13–15秒</b><span>行き先：プロフィールへ</span></div>
+          </div>
+        </div>
+        <p class="mock-note">研修で使う見本の構成です（架空の工務店の例）。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 3日間の流れ ================= -->
+<section class="sec" id="program">
+  <div class="wrap">
+    <div class="sec-head" data-rv>
+      <p class="ghost" aria-hidden="true">PROGRAM</p>
+      <span class="eyebrow">Program</span>
+      <h2>3日間で、決めて、つくって、<br>直して、回すところまで。</h2>
+      <p>研修の日のあいだを1日ずつあけ、そのあいだに自社で撮影し、社員の方に動画を見てもらいます。</p>
+    </div>
+    <div class="days" data-rv>
+      <article class="day">
+        <p class="lbl"><span class="num">1</span><span>日目</span></p>
+        <span class="hrs">研修 8時間</span>
+        <h3>決めて、台本と撮影リストまで</h3>
+        <ul><li>誰に・何を・どう動いてほしいかを1行に</li><li>AIでネタを出し、15秒の台本に</li><li>スマートフォンでの撮り方と試し撮り</li><li>撮れない場面はAIで映像をつくる</li></ul>
+      </article>
+      <article class="day day--gap">
+        <p class="gl">あいだの日</p>
+        <span class="hrs">研修の外</span>
+        <h3>自社で撮影</h3>
+        <ul><li>決めたリストどおりに3カット以上</li></ul>
+      </article>
+      <article class="day">
+        <p class="lbl"><span class="num">2</span><span>日目</span></p>
+        <span class="hrs">研修 8時間</span>
+        <h3>15秒の動画を、投稿できる形まで</h3>
+        <ul><li>CapCutで切る・声を入れる・文字を打つ</li><li>冒頭3秒とサムネイルを磨く</li><li>プロフィールと投稿文を整える</li><li>数字の見方を先に学ぶ</li></ul>
+      </article>
+      <article class="day day--gap">
+        <p class="gl">あいだの日</p>
+        <span class="hrs">研修の外</span>
+        <h3>社員に見てもらう</h3>
+        <ul><li>講師は1人1枚の添削を用意</li></ul>
+      </article>
+      <article class="day">
+        <p class="lbl"><span class="num">3</span><span>日目</span></p>
+        <span class="hrs">研修 8時間</span>
+        <h3>直して、増やして、運用計画まで</h3>
+        <ul><li>添削と社内の反応をもとに作り直す</li><li>同じやり方でもう2本</li><li>一人で60分の修了制作</li><li>研修後30日の計画を仕上げる</li></ul>
+      </article>
+    </div>
+    <p class="small days-note">1日8時間（9:00〜18:00・昼休み60分を除く）。曜日は自由にお選びいただけます（例：月・水・金）。使う道具はスマートフォン、パソコン、動画編集のCapCut、文章と映像の生成AIです。</p>
+    <div class="alt" data-rv>
+      <b>全10回の形も選べます</b>
+      <p>まとまった3日間を空けにくい場合は、1回2時間・全10回で同じ内容を進める形もご用意しています。日程と費用は、無料相談でご案内します。</p>
+    </div>
+    <div class="alt" data-rv style="margin-top:0;border-top:1px solid var(--line)">
+      <b>研修後30日まで見届けます</b>
+      <p>翌週から週2本を公式アカウントに投稿し、毎週30分で数字を振り返ります。30日後の報告会で、8本の結果を一緒に見ます。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 費用と助成金 ================= -->
+<section class="sec sec--white" id="cost">
+  <div class="wrap">
+    <div class="sec-head" data-rv>
+      <p class="ghost" aria-hidden="true">COST</p>
+      <span class="eyebrow">Cost</span>
+      <h2>国の助成金で、<br>受講料の75%が助成されます。</h2>
+      <p>厚生労働省の人材開発支援助成金（事業展開等リスキリング支援コース）を使うと、受講料40万円（税込）のうち約32.4万円が助成され、実質のご負担は1人7.6万円が目安です（中小企業が条件を満たした場合）。</p>
+    </div>
+    <div class="cost-grid">
+      <div class="cost-box" data-rv>
+        <h3>1人あたりの実質負担（3日間・24時間）</h3>
+        <p class="cost-main"><span class="num">7.6</span><b>万円</b><span>受講料40万円のうち、約32.4万円が助成金で戻ります</span></p>
+        <div class="bar bar--dark" aria-hidden="true"><i class="b1"></i><i class="b2"></i><i class="b3"></i></div>
+        <dl class="calc">
+          <div><dt>受講料</dt><dd>40万円</dd></div>
+          <div><dt>受講料の助成（75%・1人30万円が上限）</dt><dd>− 30万円</dd></div>
+          <div><dt>研修時間の賃金の助成（1時間1,000円 × 24時間）</dt><dd>− 2.4万円</dd></div>
+          <div class="tot"><dt>会社の実質負担</dt><dd>7.6万円</dd></div>
+        </dl>
+      </div>
+      <div data-rv>
+        <table class="ppl">
+          <caption>人数ごとの、会社全体の金額（報告会3万円を含む）</caption>
+          <thead><tr><th scope="col">受講する人数</th><th scope="col">最終的な負担</th><th scope="col">先にお支払いいただく額</th></tr></thead>
+          <tbody>
+            <tr><td>1人</td><td>10.6万円</td><td>43万円</td></tr>
+            <tr><td>3人</td><td>25.8万円</td><td>123万円</td></tr>
+            <tr><td>5人</td><td>41万円</td><td>203万円</td></tr>
+            <tr><td>8人</td><td>63.8万円</td><td>323万円</td></tr>
+          </tbody>
+        </table>
+        <div class="cost-notes">
+          <p class="small">金額はすべて税込です。30日後の報告会は1社あたり3万円で、助成金の対象外です。</p>
+          <p class="small">大企業の場合、1人あたりの実質負担は18.8万円が目安です（受講料の助成は上限20万円、賃金の助成は1時間500円）。</p>
+        </div>
+      </div>
+    </div>
+    <ol class="pay" data-rv>
+      <li><span class="n">01</span><h3>先に、受講料の全額をお支払い</h3><p>研修の前に、会社から全額をお支払いいただきます。</p></li>
+      <li><span class="n">02</span><h3>研修のあとに、会社が申請</h3><p>研修が終わってから、会社が労働局に支給を申請します。</p></li>
+      <li><span class="n">03</span><h3>審査のあと、助成金が支給される</h3><p>条件を満たしていれば、1人あたり約32.4万円が戻ります。</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ================= 助成金の条件 ================= -->
+<section class="sec">
+  <div class="wrap">
+    <div class="sec-head" data-rv>
+      <span class="eyebrow">Conditions</span>
+      <h2>助成金を受け取るための、4つの条件。</h2>
+      <p>1つでも欠けると助成金は支給されません。お申し込みの前に、必ずご確認ください。</p>
+    </div>
+    <ol class="cond" data-rv>
+      <li><span class="num">1</span><h3>研修の1か月前までに、計画を出す</h3><p>会社が労働局に「職業訓練実施計画届」を提出します。</p></li>
+      <li><span class="num">2</span><h3>会社の業務として受講する</h3><p>勤務時間の中で受けていただきます。時間外や休日の分は、賃金の助成が出ません。</p></li>
+      <li><span class="num">3</span><h3>8割以上、出席する</h3><p>24時間のうち19.2時間以上です。3日間の形では、1日休むと届きません。</p></li>
+      <li><span class="num">4</span><h3>受講料を、本人に負担させない</h3><p>一部でも受講する方が支払うと、助成金は支給されません。</p></li>
+    </ol>
+    <div class="honest" data-rv>
+      <div><h3>支給を保証するものではありません</h3><p>支給の可否と金額は、労働局の審査で決まります。支給されなかった場合も、受講料は変わりません。</p></div>
+      <div><h3>申請は、会社が行います</h3><p>当社は、申請に必要なカリキュラム・時間数の書類・請求書・領収書をご用意します。代わりに手続きができるのは社会保険労務士です。</p></div>
+      <div><h3>制度には期限があります</h3><p>このコースは、令和8年度（2027年3月）までの期間限定の制度とされています。内容は年度ごとに見直されることがあります。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 会社について ================= -->
+<section class="sec sec--white" id="about">
+  <div class="wrap">
+    <div class="sec-head" data-rv>
+      <p class="ghost" aria-hidden="true">COMPANY</p>
+      <span class="eyebrow">Company</span>
+      <h2>映像制作とSNS運用を、<br>仕事にしている会社です。</h2>
+    </div>
+    <div class="co-grid">
+      <div data-rv>
+        <p class="co-lead">日々のSNS運用で企業の隣に立ち、勝負どころでは映像で心を動かす。累計150社以上の現場で使ってきた手順を、研修にしました。</p>
+        <p class="co-text">株式会社CARASUは、SNS運用・SNSマーケティングを主軸に、企業のWebCMや広告動画の制作までを手がけています。この研修は、その現場の手順を、社員の方がスマートフォンで再現できる形に組み直したものです。</p>
+      </div>
+      <table class="co-tbl" data-rv>
+        <tbody>
+          <tr><th scope="row">会社名</th><td>株式会社CARASU（CARASU Inc.）</td></tr>
+          <tr><th scope="row">設立</th><td>2025年3月</td></tr>
+          <tr><th scope="row">代表者</th><td>代表取締役　塩谷　陽</td></tr>
+          <tr><th scope="row">事業内容</th><td>SNSマーケティング ／ 映像制作 ／ Web制作・開発 ／ SNS・広告運用</td></tr>
+          <tr><th scope="row">所在地</th><td>〒105-0001　東京都港区虎ノ門2-5-5 櫻ビル3F</td></tr>
+          <tr><th scope="row">経営顧問</th><td>中川　信行（元マイナビ会長）<br>毛利　裕二</td></tr>
+          <tr><th scope="row">顧問弁護士</th><td>越水弁護士事務所　弁護士　越水　遥</td></tr>
+          <tr><th scope="row">取引銀行</th><td>三井住友銀行　丸の内支店<br>芝信用金庫　新橋支店</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="works" data-rv>
+      <div class="works-head">
+        <h3>ブランドムービー・プロモーションムービー（一部）</h3>
+      </div>
+      <div class="works-grid">
+        <figure class="work"><video class="js-work" muted loop playsinline preload="none" controlslist="nodownload noplaybackrate noremoteplayback" disablepictureinpicture data-src="https://pub-7e316d856046464da0a9c4af67174676.r2.dev/black-flys-preview.mp4"></video><figcaption>BLACK FLYS<span>ブランドムービー</span></figcaption></figure>
+        <figure class="work"><video class="js-work" muted loop playsinline preload="none" controlslist="nodownload noplaybackrate noremoteplayback" disablepictureinpicture data-src="https://pub-7e316d856046464da0a9c4af67174676.r2.dev/yuzawa-kogen-preview.mp4"></video><figcaption>湯沢高原<span>プロモーションムービー</span></figcaption></figure>
+        <figure class="work"><video class="js-work" muted loop playsinline preload="none" controlslist="nodownload noplaybackrate noremoteplayback" disablepictureinpicture data-src="https://pub-7e316d856046464da0a9c4af67174676.r2.dev/beeden-07-preview.mp4"></video><figcaption>BEEDEN<span>ブランドムービー</span></figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= よくある質問 ================= -->
+<section class="sec" id="faq">
+  <div class="wrap">
+    <div class="sec-head" data-rv>
+      <span class="eyebrow">FAQ</span>
+      <h2>よくあるご質問</h2>
+    </div>
+    <div class="faq" data-rv>
+      <details><summary><span class="q">Q</span>動画をつくったことがない社員でも、受けられますか。<span class="pm" aria-hidden="true"></span></summary><div class="a">はい。未経験の方を前提にしています。編集は、操作表を見ながら一つずつ進めます。3日目に「一人で15秒を60分以内」をその場で確かめ、届かなかった方は個別にフォローします。</div></details>
+      <details><summary><span class="q">Q</span>何人から受けられますか。<span class="pm" aria-hidden="true"></span></summary><div class="a">1人から受講いただけます。社内で続けるためには、進め役と、その方が休むときの代わりの方の2人以上での受講をおすすめしています。</div></details>
+      <details><summary><span class="q">Q</span>必要な機材はありますか。<span class="pm" aria-hidden="true"></span></summary><div class="a">スマートフォンとパソコンがあれば受講できます。カメラや照明などの専用機材は要りません。編集に使うCapCutは無料版で進めます。生成AIの利用料がかかる場合は、助成金の対象外です。</div></details>
+      <details><summary><span class="q">Q</span>1日休んだ場合、助成金はどうなりますか。<span class="pm" aria-hidden="true"></span></summary><div class="a">3日間の形では、1日休むと出席が8割に届かず、その方の助成金は支給されません。そのため、日程は全員がそろう日で決めます。病気・けが・天災の場合は日程を変更できますが、期限内の届け出が必要です。</div></details>
+      <details><summary><span class="q">Q</span>助成金の申請は、代わりにやってもらえますか。<span class="pm" aria-hidden="true"></span></summary><div class="a">申請は会社が行うもので、当社が代わりに提出することはできません。申請に必要な研修側の書類は当社がご用意します。手続きを任せたい場合は、社会保険労務士にご依頼いただく形になります。</div></details>
+      <details><summary><span class="q">Q</span>研修はどこで行いますか。<span class="pm" aria-hidden="true"></span></summary><div class="a">会場や実施の形は、人数と所在地に合わせて無料相談でご案内します。</div></details>
+      <details><summary><span class="q">Q</span>どの業種でも受けられますか。<span class="pm" aria-hidden="true"></span></summary><div class="a">業種は問いません。採用・集客・問い合わせなど、動画の目的を最初に1つ決め、御社の題材で進めます。助成金の対象になるかどうかは、事業の内容や受講する方の雇用の形によって変わるため、無料相談で一緒に確認します。</div></details>
+      <details><summary><span class="q">Q</span>無料相談を受けたら、申し込まないといけませんか。<span class="pm" aria-hidden="true"></span></summary><div class="a">いいえ。その場でのご契約はお願いしていません。御社に合わないと判断した場合は、その旨を率直にお伝えします。</div></details>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 相談フォーム ================= -->
+<section class="sec sec--ink cta" id="consult">
+  <div class="wrap">
+    <div class="cta-grid">
+      <div data-rv>
+        <span class="eyebrow">Free consultation</span>
+        <h2>まずは60分、<br>御社の場合を整理します。</h2>
+        <p class="cta-lead">オンラインで、担当者がお話を伺います。研修が合うかどうかも含めて、判断の材料をお渡しします。</p>
+        <ul class="know">
+          <li><span class="n">01</span><div><b>助成金の対象になりそうか</b><span>会社の規模・受講する方の雇用の形・時期から、条件を一緒に確認します。</span></div></li>
+          <li><span class="n">02</span><div><b>御社の題材で、どんな動画がつくれるか</b><span>目的と届けたい相手を伺い、最初の1本の方向を整理します。</span></div></li>
+          <li><span class="n">03</span><div><b>人数と日程、費用の目安</b><span>先にお支払いいただく額と、最終的な負担の目安をお出しします。</span></div></li>
+        </ul>
+        <p class="cta-assure">その場でのご契約はお願いしていません。</p>
+      </div>
+
+      <form class="form" id="consultForm" novalidate data-rv>
+        <h3>初回60分 無料相談のお申し込み</h3>
+        <p class="form-sub">1営業日以内に、担当者から日程のご連絡を差し上げます。</p>
+        <div class="fields">
+          <div class="field field--full"><label for="company">会社名<span class="req">必須</span></label><input type="text" id="company" name="company" autocomplete="organization" placeholder="株式会社〇〇" required></div>
+          <div class="field"><label for="name">お名前<span class="req">必須</span></label><input type="text" id="name" name="name" autocomplete="name" placeholder="山田 太郎" required></div>
+          <div class="field"><label for="tel">電話番号<span class="req">必須</span></label><input type="tel" id="tel" name="tel" autocomplete="tel" inputmode="tel" placeholder="03-0000-0000" required></div>
+          <div class="field field--full"><label for="email">メールアドレス<span class="req">必須</span></label><input type="email" id="email" name="email" autocomplete="email" inputmode="email" placeholder="you@example.co.jp" required></div>
+          <div class="field"><label for="people">受講を考えている人数<span class="opt">任意</span></label>
+            <select id="people" name="people"><option value="">選択してください</option><option>1人</option><option>2〜3人</option><option>4〜5人</option><option>6〜8人</option><option>9人以上</option><option>まだ決まっていない</option></select></div>
+          <div class="field"><label for="when">受講したい時期<span class="opt">任意</span></label>
+            <select id="when" name="when"><option value="">選択してください</option><option>2か月以内</option><option>3か月以内</option><option>半年以内</option><option>まだ決まっていない</option></select></div>
+          <div class="field field--full"><label for="slot">相談のご希望日時<span class="opt">任意</span></label><input type="text" id="slot" name="slot" placeholder="例：平日の午後、〇月〇日 15時以降 など"></div>
+          <div class="field field--full"><label for="message">ご相談したいこと<span class="opt">任意</span></label><textarea id="message" name="message" placeholder="例：採用のためにInstagramを始めたい／外注している動画を社内でつくれるようにしたい など"></textarea></div>
+          <label class="agree"><input type="checkbox" id="agree" name="agree" required><span><a href="https://carasu.jp/privacy.html" target="_blank" rel="noopener">個人情報の取り扱い</a>に同意します<span class="req">必須</span></span></label>
+          <div class="trap" aria-hidden="true"><label for="cs_url">この欄は入力しないでください</label><input type="text" id="cs_url" name="cs_url" tabindex="-1" autocomplete="off"></div>
+        </div>
+        <button type="submit" class="btn btn--lg">無料相談を申し込む <span class="arr" aria-hidden="true">→</span></button>
+        <div id="formMsg" role="status"></div>
+        <p class="form-note">ご入力いただいた内容は、ご相談への対応のためにのみ使用します。お急ぎの場合は <a href="tel:0368444513">03-6844-4513</a>（平日10:00〜19:00）へお電話ください。</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <div>
+      <a href="https://carasu.jp/"><img src="https://carasu.jp/assets/img/logo-black.png" alt="CARASU" width="88" height="28"></a>
+      <address>株式会社CARASU<br>〒105-0001 東京都港区虎ノ門2-5-5 櫻ビル3F<br>Tel: 03-6844-4513 ／ Email: info@carasu.jp</address>
+    </div>
+    <div class="ft-links">
+      <a href="https://carasu.jp/about.html" target="_blank" rel="noopener">会社概要</a>
+      <a href="https://carasu.jp/works.html" target="_blank" rel="noopener">制作実績</a>
+      <a href="https://carasu.jp/privacy.html" target="_blank" rel="noopener">個人情報の取り扱い</a>
+    </div>
+    <div class="ft-legal">
+      <p class="small">このページの助成金に関する金額は、中小企業が人材開発支援助成金（事業展開等リスキリング支援コース）の条件を満たした場合の目安です。支給の可否・金額は労働局の審査によって決まり、当社が支給を保証するものではありません。制度の内容は変更されることがあります。最新の情報は厚生労働省または管轄の労働局でご確認ください。</p>
+      <small>© 2026 CARASU Inc. All rights reserved.</small>
+    </div>
+  </div>
+</footer>
+
+<div class="dock" id="dock">
+  <p>国の助成で <b>実質7.6万円</b>／1人<br>初回60分・オンライン相談</p>
+  <a class="btn btn--light" href="#consult">無料相談を申し込む</a>
+</div>
+
+<script>
+(function () {
+  document.body.classList.remove('no-js');
+
+  /* ふわっと出す */
+  var rv = document.querySelectorAll('[data-rv]');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } });
+    }, { threshold: 0.08, rootMargin: '0px 0px -6% 0px' });
+    rv.forEach(function (el) { io.observe(el); });
+  } else { rv.forEach(function (el) { el.classList.add('is-in'); }); }
+
+  /* 制作実績の動画：画面に入ったときだけ無音で再生。保存はさせない */
+  var vids = document.querySelectorAll('.js-work');
+  vids.forEach(function (v) {
+    v.addEventListener('contextmenu', function (e) { e.preventDefault(); });
+  });
+  if ('IntersectionObserver' in window) {
+    var vo = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        var v = e.target;
+        if (e.isIntersecting) {
+          if (!v.src && v.dataset.src) { v.src = v.dataset.src; }
+          var p = v.play(); if (p && p.catch) { p.catch(function () {}); }
+        } else { v.pause(); }
+      });
+    }, { threshold: 0.35 });
+    vids.forEach(function (v) { vo.observe(v); });
+  }
+
+  /* ヘッダー：暗い最初の画面の上では透かし、過ぎたら白地に */
+  var hd = document.getElementById('hd');
+  var heroEl = document.querySelector('.hero');
+  var stripEl = document.querySelector('.hero-strip-wrap');
+  var onScroll = function () { if (hd && heroEl) { var edge = stripEl ? stripEl.getBoundingClientRect().top + window.scrollY : heroEl.offsetHeight; hd.classList.toggle('is-solid', window.scrollY > edge - 70); } };
+  window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+  /* スマホの枠と帯の動画：見えているあいだだけ無音で流す */
+  var loops = document.querySelectorAll('.js-loop');
+  loops.forEach(function (v) {
+    v.addEventListener('contextmenu', function (e) { e.preventDefault(); });
+    v.addEventListener('playing', function () { v.classList.add('is-on'); });
+  });
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!reduce && 'IntersectionObserver' in window) {
+    var lo = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        var v = e.target;
+        if (e.isIntersecting) {
+          if (!v.src && v.dataset.src) { v.src = v.dataset.src; }
+          var p = v.play(); if (p && p.catch) { p.catch(function () {}); }
+        } else { v.pause(); }
+      });
+    }, { threshold: 0.2 });
+    loops.forEach(function (v) { lo.observe(v); });
+  }
+
+  /* スマホ下の帯：最初の画面を過ぎたら出し、フォームが見えているあいだは隠す */
+  var dock = document.getElementById('dock');
+  var hero = document.querySelector('.hero');
+  var consult = document.getElementById('consult');
+  if (dock && hero && consult && 'IntersectionObserver' in window) {
+    var pastHero = false, onForm = false;
+    var upd = function () { dock.classList.toggle('is-on', pastHero && !onForm); };
+    new IntersectionObserver(function (es) { pastHero = !es[0].isIntersecting; upd(); }, { threshold: 0.05 }).observe(hero);
+    new IntersectionObserver(function (es) { onForm = es[0].isIntersecting; upd(); }, { threshold: 0.05 }).observe(consult);
+  }
+})();
+</script>
+
+<!-- 無料相談フォームの送信。
+     carasu.jp のお問い合わせフォームと同じ決まり：送ってくれたものは絶対に捨てない。
+       ① 送信の前に、入力を端末に「未送信」として残す
+       ② 受け取り口へ送る
+       ③ 受け取れたと確認できたときだけ、入力を消して「受け付けました」と出す
+       ④ 送れなかったときは入力を消さず、メールで送る予備手段と電話番号をその場に出す
+       ⑤ 次に開いたときに未送信が残っていれば、送り直す
+     嘘の完了メッセージは出さない。 -->
+<script>
+(function () {
+  var form = document.getElementById('consultForm');
+  var msg  = document.getElementById('formMsg');
+  if (!form || !msg) return;
+
+  var host     = document.body;
+  var ENDPOINT = (host.getAttribute('data-form-endpoint') || '').trim();
+  var TO       = (host.getAttribute('data-form-to')  || 'info@carasu.jp').trim();
+  var TEL      = (host.getAttribute('data-form-tel') || '03-6844-4513').trim();
+  var KEY      = 'carasu_kenshu_unsent';
+  var TYPE     = '【AI動画内製化研修】初回60分 無料相談';
+
+  function held() {
+    try { var a = JSON.parse(localStorage.getItem(KEY) || '[]'); return Array.isArray(a) ? a : (a ? [a] : []); }
+    catch (e) { return []; }
+  }
+  function writeAll(a) { try { localStorage.setItem(KEY, JSON.stringify(a.slice(-20))); } catch (e) {} }
+  function keep(d) { var a = held().filter(function (x) { return x && x.cid !== d.cid; }); a.push(d); writeAll(a); }
+  function drop(cid) { writeAll(held().filter(function (x) { return x && x.cid !== cid; })); }
+  function val(id) { var el = document.getElementById(id); return el ? String(el.value || '').trim() : ''; }
+
+  function collect() {
+    var extra = [
+      val('people')  ? '受講を考えている人数：' + val('people') : '',
+      val('when')    ? '受講したい時期：' + val('when') : '',
+      val('slot')    ? '相談のご希望日時：' + val('slot') : ''
+    ].filter(Boolean).join('\n');
+    var note = (extra ? extra + '\n\n' : '') + 'ご相談したいこと：\n' + (val('message') || '（記入なし）');
+    return {
+      kind: 'contact',
+      cid: 'k' + Date.now() + '-' + Math.random().toString(36).slice(2, 8),
+      name: val('name'), company: val('company'), email: val('email'), tel: val('tel'),
+      type: TYPE, slot: val('slot'), note: note, trap: val('cs_url'),
+      page_url: location.href,
+      ref_host: (document.referrer || '').split('/')[2] || '(direct)',
+      ua: navigator.userAgent
+    };
+  }
+
+  function asText(d) {
+    return ['会社名：' + d.company, 'お名前：' + d.name, 'メールアドレス：' + d.email, '電話番号：' + d.tel, '種別：' + d.type].join('\n') + '\n\n' + d.note;
+  }
+  function box(danger) {
+    msg.style.display = 'block'; msg.innerHTML = '';
+    msg.style.borderColor = danger ? '#8a1f1f' : 'var(--ink)';
+    return msg;
+  }
+  function line(parent, text, bold) {
+    var p = document.createElement('p'); p.style.margin = '0 0 8px';
+    if (bold) { p.style.fontWeight = '700'; }
+    p.textContent = text; parent.appendChild(p); return p;
+  }
+
+  function showFallback(d, headline) {
+    var b = box(true);
+    line(b, headline, true);
+    line(b, 'お手数ですが、下のボタンからメールでお送りください。入力内容はそのまま残してあります。');
+    var text = asText(d);
+    var url = 'mailto:' + TO + '?subject=' + encodeURIComponent('研修の無料相談（' + (d.company || '会社名未記入') + '）') + '&body=' + encodeURIComponent(text);
+    var wrap = document.createElement('p'); wrap.style.margin = '12px 0 4px';
+    if (url.length < 1900) {
+      var a = document.createElement('a'); a.href = url; a.className = 'btn'; a.textContent = 'メールで送る'; wrap.appendChild(a);
+    }
+    var copy = document.createElement('button'); copy.type = 'button'; copy.className = 'btn btn--ghost'; copy.textContent = '入力内容をコピー';
+    copy.addEventListener('click', function () {
+      var done = function () { copy.textContent = 'コピーしました'; };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done, function () { copy.textContent = 'コピーできませんでした'; });
+      } else {
+        var ta = document.createElement('textarea'); ta.value = text; document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); done(); } catch (e) { copy.textContent = 'コピーできませんでした'; }
+        document.body.removeChild(ta);
+      }
+    });
+    wrap.appendChild(copy); b.appendChild(wrap);
+    line(b, 'お急ぎの場合はお電話ください：' + TEL + '（平日10:00〜19:00）');
+    b.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+
+  function send(d, onOk, onFail) {
+    if (!ENDPOINT) { onFail('未接続'); return; }
+    var payload = JSON.stringify(d);
+    var settled = false;
+    var finish = function (ok, why) { if (settled) return; settled = true; ok ? onOk() : onFail(why); };
+    var timer = setTimeout(function () {
+      try { if (navigator.sendBeacon) { navigator.sendBeacon(ENDPOINT, new Blob([payload], { type: 'text/plain;charset=UTF-8' })); } } catch (e) {}
+      finish(false, '確認が取れませんでした');
+    }, 8000);
+    fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=UTF-8' }, body: payload })
+      .then(function (res) { return res.json().catch(function () { return null; }); })
+      .then(function (r) {
+        clearTimeout(timer);
+        if (r && (r.ok === true || r.saved === true)) { finish(true); return; }
+        finish(false, (r && r.error) ? '受け付けられませんでした（' + r.error + '）' : '受け取りの確認が取れませんでした');
+      })
+      .catch(function () {
+        clearTimeout(timer);
+        var beaconed = false;
+        try { if (navigator.sendBeacon) { beaconed = navigator.sendBeacon(ENDPOINT, new Blob([payload], { type: 'text/plain;charset=UTF-8' })); } } catch (e) {}
+        finish(false, beaconed ? '確認が取れませんでした' : 'ネットワークにつながりませんでした');
+      });
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!form.checkValidity()) {
+      var b0 = box(true); line(b0, '未入力の項目があります。ご確認ください。'); form.reportValidity(); return;
+    }
+    var d = collect();
+    keep(d);
+    var btn = form.querySelector('button[type="submit"]');
+    var label = btn ? btn.innerHTML : '';
+    if (btn) { btn.disabled = true; btn.textContent = '送信しています…'; }
+    var restore = function () { if (btn) { btn.disabled = false; btn.innerHTML = label; } };
+
+    send(d, function () {
+      drop(d.cid); restore();
+      var b = box(false);
+      line(b, '無料相談のお申し込みを受け付けました。', true);
+      line(b, '1営業日以内に、担当者から日程のご連絡を差し上げます。メールが届かない場合は、迷惑メールフォルダもご確認ください。');
+      form.reset();
+      b.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }, function (why) {
+      restore();
+      showFallback(d, ENDPOINT ? 'まだ送信できていません（' + why + '）。' : 'ただいまフォームからの送信を受け付けられません。');
+    });
+  });
+
+  (function retry() {
+    if (!ENDPOINT) return;
+    var pending = held(); if (!pending.length) return;
+    pending.forEach(function (d) {
+      send(d, function () {
+        drop(d.cid);
+        var b = box(false);
+        line(b, '前回送信できていなかったお申し込みを送信しました。', true);
+      }, function () {});
+    });
+  })();
+})();
+</script>
+</body>
+</html>
