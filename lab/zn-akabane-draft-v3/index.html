@@ -28,8 +28,11 @@ a{color:inherit;text-decoration:none}
 .ph.light::before{color:rgba(0,0,0,.07)}
 /* 実際の写真（赤羽店で撮影） */
 img.pic{display:block;width:100%;object-fit:cover;background:#2b2a26}
-.fv .trio{display:grid;grid-template-columns:repeat(3,1fr);margin-top:2px;padding-top:44px;background:linear-gradient(180deg,rgba(255,255,255,0) 0,#fff 44px)}
-.fv .trio img{display:block;width:100%;height:236px;object-fit:cover;object-position:50% 0}
+.fv .trio{position:relative;height:300px;margin-top:2px;background:linear-gradient(180deg,rgba(255,255,255,0) 0,#fff 44px)}
+.fv .trio img{position:absolute;top:44px;display:block;width:41%;height:256px;object-fit:cover;object-position:50% 0}
+.fv .trio img:nth-child(1){left:0;-webkit-mask-image:linear-gradient(90deg,#000 78%,transparent);mask-image:linear-gradient(90deg,#000 78%,transparent)}
+.fv .trio img:nth-child(3){right:0;-webkit-mask-image:linear-gradient(270deg,#000 78%,transparent);mask-image:linear-gradient(270deg,#000 78%,transparent)}
+.fv .trio img:nth-child(2){left:28.5%;width:43%;top:30px;height:270px;z-index:2;-webkit-mask-image:linear-gradient(90deg,transparent,#000 15%,#000 85%,transparent);mask-image:linear-gradient(90deg,transparent,#000 15%,#000 85%,transparent)}
 .feature .photo img.pic{height:320px;border-radius:14px;object-position:50% 38%}
 .trainers .wall img.pic{height:210px}
 .tcard img.pic{height:400px;object-position:50% 8%;background:#f4f5f7}
