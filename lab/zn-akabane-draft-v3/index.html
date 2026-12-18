@@ -28,11 +28,13 @@ a{color:inherit;text-decoration:none}
 .ph.light::before{color:rgba(0,0,0,.07)}
 /* 実際の写真（赤羽店で撮影） */
 img.pic{display:block;width:100%;object-fit:cover;background:#2b2a26}
-.fv img.pic{height:380px;margin-top:10px;object-position:50% 10%;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 18%);mask-image:linear-gradient(180deg,transparent 0,#000 18%)}
+.fv .trio{display:grid;grid-template-columns:repeat(3,1fr);margin-top:8px}
+.fv .trio img{display:block;width:100%;height:232px;object-fit:cover;object-position:50% 0;mix-blend-mode:multiply}
+.fv .trio img:nth-child(2){height:250px;margin-top:-18px}
 .feature .photo img.pic{height:320px;border-radius:14px;object-position:50% 38%}
 .trainers .wall img.pic{height:210px}
 .tcard img.pic{height:400px;object-position:50% 8%;background:#f4f5f7}
-.studio img.pic{height:300px;border-radius:12px;margin-top:18px;object-position:50% 45%}
+.studio img.pic{height:auto;border-radius:12px;margin-top:18px}
 
 /* ボタン */
 .pill{display:inline-flex;align-items:center;justify-content:space-between;gap:14px;background:linear-gradient(90deg,var(--gold),var(--gold2));color:#fff;font-weight:900;border-radius:999px;padding:10px 12px 10px 26px;font-size:16px;letter-spacing:.06em;box-shadow:0 8px 20px rgba(163,124,54,.35)}
@@ -86,7 +88,10 @@ img.pic{display:block;width:100%;object-fit:cover;background:#2b2a26}
 @keyframes flow{to{transform:translateX(-50%)}}
 .card{width:232px;flex:none;background:var(--bg);border-radius:6px;overflow:hidden}
 .card .pair{display:grid;grid-template-columns:1fr 1fr;gap:2px}
-.card .ph{height:150px;font-size:10px}
+.card .ba{position:relative;height:150px}
+.card .ba img{display:block;width:100%;height:100%;object-fit:cover}
+.card .ba span{position:absolute;left:7px;top:6px;font-size:10.5px;font-weight:900;line-height:1;padding:3px 7px;border-radius:999px;background:#fff;color:#6d6c66}
+.card .ba.after span{background:var(--gold);color:#fff}
 .card .plate{background:var(--ink2);color:#fff;text-align:center;padding:8px 6px 10px}
 .card .plate small{display:block;font-size:11px;font-weight:700;color:var(--gold2)}
 .card .plate .num{font-size:30px;line-height:1.1}
@@ -276,7 +281,7 @@ footer b{display:block;color:#fff;font-size:15px;letter-spacing:.08em}
     <div class="laurel"><span class="num">4.7</span>技術・仕上がり<br>の評価 ※1</div>
     <div class="laurel"><span class="num">93<small style="font-size:14px">%</small></span>リピート率<br>※2</div>
   </div>
-  <img class="pic" src="img/egao.jpg" alt="笑顔で施術する赤羽店のトレーナー" width="900" height="1545">
+  <div class="trio"><img src="img/fv-riko.jpg" alt="RIKO トレーナー" width="560" height="784"><img src="img/fv-kanon.jpg" alt="KANON トレーナー" width="560" height="747"><img src="img/fv-narumi.jpg" alt="NARUMI トレーナー" width="560" height="783"></div>
   <div class="cta-wrap"><a class="pill" href="#aki">空き状況を見る <i>→</i></a></div>
   <p class="band"><b>もみほぐしてから、伸ばす。</b><br>可動域から変える、全力ストレッチ。</p>
   <p class="cite">※1 ホットペッパービューティー掲載の評価（2026年12月1日時点・直近1年）。※2 公式サイト記載の数値（算出の条件は掲載前に確認）。効果の感じ方には個人差があります。</p>
@@ -300,17 +305,17 @@ footer b{display:block;color:#fff;font-size:15px;letter-spacing:.08em}
   <ul class="gains"><li>首と肩が、軽い</li><li>腰の張りが、抜ける</li><li>立ち姿が、変わる</li></ul>
   <div class="change">
   <div class="marquee">
-    <div class="card"><div class="pair"><div class="ph light">前｜前屈</div><div class="ph">後｜前屈</div></div><div class="plate"><small>前屈の深さ</small><span class="num">+12<span>cm</span></span></div><p class="who">40代・会社員／90分・1回</p></div>
-    <div class="card"><div class="pair"><div class="ph light">前｜腕上げ</div><div class="ph">後｜腕上げ</div></div><div class="plate"><small>肩の上がる角度</small><span class="num">+25<span>°</span></span></div><p class="who">50代・営業職／60分・1回</p></div>
-    <div class="card"><div class="pair"><div class="ph light">前｜横向き</div><div class="ph">後｜横向き</div></div><div class="plate"><small>頭の位置（前への出方）</small><span class="num">-4<span>cm</span></span></div><p class="who">30代・エンジニア／90分・3回</p></div>
-    <div class="card"><div class="pair"><div class="ph light">前｜開脚</div><div class="ph">後｜開脚</div></div><div class="plate"><small>開脚の角度</small><span class="num">+18<span>°</span></span></div><p class="who">40代・ゴルフ歴10年／90分・1回</p></div>
-    <div class="card"><div class="pair"><div class="ph light">前｜前屈</div><div class="ph">後｜前屈</div></div><div class="plate"><small>前屈の深さ</small><span class="num">+12<span>cm</span></span></div><p class="who">40代・会社員／90分・1回</p></div>
-    <div class="card"><div class="pair"><div class="ph light">前｜腕上げ</div><div class="ph">後｜腕上げ</div></div><div class="plate"><small>肩の上がる角度</small><span class="num">+25<span>°</span></span></div><p class="who">50代・営業職／60分・1回</p></div>
-    <div class="card"><div class="pair"><div class="ph light">前｜横向き</div><div class="ph">後｜横向き</div></div><div class="plate"><small>頭の位置（前への出方）</small><span class="num">-4<span>cm</span></span></div><p class="who">30代・エンジニア／90分・3回</p></div>
-    <div class="card"><div class="pair"><div class="ph light">前｜開脚</div><div class="ph">後｜開脚</div></div><div class="plate"><small>開脚の角度</small><span class="num">+18<span>°</span></span></div><p class="who">40代・ゴルフ歴10年／90分・1回</p></div>
+    <div class="card"><div class="pair"><div class="ba"><img src="img/ba-zenkutsu-mae.svg" alt="施術前の前屈（見本の図）"><span>前</span></div><div class="ba after"><img src="img/ba-zenkutsu-ato.svg" alt="施術後の前屈（見本の図）"><span>後</span></div></div><div class="plate"><small>前屈の深さ</small><span class="num">+12<span>cm</span></span></div><p class="who">40代・会社員／90分・1回</p></div>
+    <div class="card"><div class="pair"><div class="ba"><img src="img/ba-ude-mae.svg" alt="施術前の腕上げ（見本の図）"><span>前</span></div><div class="ba after"><img src="img/ba-ude-ato.svg" alt="施術後の腕上げ（見本の図）"><span>後</span></div></div><div class="plate"><small>肩の上がる角度</small><span class="num">+25<span>°</span></span></div><p class="who">50代・営業職／60分・1回</p></div>
+    <div class="card"><div class="pair"><div class="ba"><img src="img/ba-yoko-mae.svg" alt="施術前の横向き（見本の図）"><span>前</span></div><div class="ba after"><img src="img/ba-yoko-ato.svg" alt="施術後の横向き（見本の図）"><span>後</span></div></div><div class="plate"><small>頭の位置（前への出方）</small><span class="num">-4<span>cm</span></span></div><p class="who">30代・エンジニア／90分・3回</p></div>
+    <div class="card"><div class="pair"><div class="ba"><img src="img/ba-kaikyaku-mae.svg" alt="施術前の開脚（見本の図）"><span>前</span></div><div class="ba after"><img src="img/ba-kaikyaku-ato.svg" alt="施術後の開脚（見本の図）"><span>後</span></div></div><div class="plate"><small>開脚の角度</small><span class="num">+18<span>°</span></span></div><p class="who">40代・ゴルフ歴10年／90分・1回</p></div>
+    <div class="card"><div class="pair"><div class="ba"><img src="img/ba-zenkutsu-mae.svg" alt="施術前の前屈（見本の図）"><span>前</span></div><div class="ba after"><img src="img/ba-zenkutsu-ato.svg" alt="施術後の前屈（見本の図）"><span>後</span></div></div><div class="plate"><small>前屈の深さ</small><span class="num">+12<span>cm</span></span></div><p class="who">40代・会社員／90分・1回</p></div>
+    <div class="card"><div class="pair"><div class="ba"><img src="img/ba-ude-mae.svg" alt="施術前の腕上げ（見本の図）"><span>前</span></div><div class="ba after"><img src="img/ba-ude-ato.svg" alt="施術後の腕上げ（見本の図）"><span>後</span></div></div><div class="plate"><small>肩の上がる角度</small><span class="num">+25<span>°</span></span></div><p class="who">50代・営業職／60分・1回</p></div>
+    <div class="card"><div class="pair"><div class="ba"><img src="img/ba-yoko-mae.svg" alt="施術前の横向き（見本の図）"><span>前</span></div><div class="ba after"><img src="img/ba-yoko-ato.svg" alt="施術後の横向き（見本の図）"><span>後</span></div></div><div class="plate"><small>頭の位置（前への出方）</small><span class="num">-4<span>cm</span></span></div><p class="who">30代・エンジニア／90分・3回</p></div>
+    <div class="card"><div class="pair"><div class="ba"><img src="img/ba-kaikyaku-mae.svg" alt="施術前の開脚（見本の図）"><span>前</span></div><div class="ba after"><img src="img/ba-kaikyaku-ato.svg" alt="施術後の開脚（見本の図）"><span>後</span></div></div><div class="plate"><small>開脚の角度</small><span class="num">+18<span>°</span></span></div><p class="who">40代・ゴルフ歴10年／90分・1回</p></div>
   </div>
 </div>
-  <p class="foot">※上の数値と人物は見本です。実際のお客様の計測と写真に差し替えます。※お客様の感想にもとづく内容で、効果を保証するものではありません。</p>
+  <p class="foot">※上の数値と図は見本です。実際のお客様の計測と写真に差し替えます。※お客様の感想にもとづく内容で、効果を保証するものではありません。</p>
 </section>
 
 <!-- 料金 -->
@@ -406,7 +411,7 @@ footer b{display:block;color:#fff;font-size:15px;letter-spacing:.08em}
 <section class="studio">
   <div class="ghost">STUDIO</div>
   <p class="en title">STUDIO</p>
-  <img class="pic" src="img/koshitsu.jpg" alt="赤羽店の完全個室での施術の様子" width="900" height="1545" loading="lazy">
+  <img class="pic" src="img/naikan.jpg" alt="赤羽店の完全個室の内観" width="960" height="720" loading="lazy">
   <div class="route"><div class="ph light">①赤羽駅東口を直進</div><div class="ph light">②はんこ屋さん21を右折</div><div class="ph light">③ビルの入口</div></div>
   <table class="info">
     <tr><th>住所</th><td>東京都北区赤羽2-17-7 プライム赤羽 4階<br>赤羽駅東口から徒歩4分</td></tr>
@@ -418,6 +423,7 @@ footer b{display:block;color:#fff;font-size:15px;letter-spacing:.08em}
 
 <!-- 最後 -->
 <section class="final">
+  <img class="pic" src="img/brand-te.jpg" alt="全力ストレッチの施術の手もと" width="960" height="960" loading="lazy" style="height:300px">
   <div class="top">
     <b>固まった身体を、<br>今日、変える。</b>
     <a class="pill" href="#aki">初回体験を予約する <i>→</i></a>
@@ -426,6 +432,7 @@ footer b{display:block;color:#fff;font-size:15px;letter-spacing:.08em}
   <a class="row" href="#aki"><span class="en">WEB<br>RESERVE</span><span>空き状況を見てネットで予約</span></a>
   <a class="row" href="#"><span class="en">LINE</span><span>LINEで相談・予約</span></a>
   <a class="row" href="#"><span class="en">CALL US</span><span>お電話で予約（10時〜22時）</span></a>
+  <img class="pic" src="img/brand-group.jpg" alt="全力ストレッチのトレーナー" width="1200" height="484" loading="lazy" style="height:auto">
 </section>
 
 <footer><b>全力ストレッチ 赤羽店</b>ラフ案 第3版（写真・数値の一部・お客様の声は見本）</footer>
