@@ -26,6 +26,12 @@ a{color:inherit;text-decoration:none}
 .ph::before{content:"PHOTO";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font-family:"Montserrat",sans-serif;font-weight:900;font-size:26px;letter-spacing:.2em;color:rgba(255,255,255,.08)}
 .ph.light{background:linear-gradient(160deg,#e9e6df,#cfcbc1);color:#6d6c66}
 .ph.light::before{color:rgba(0,0,0,.07)}
+/* 実際の写真（赤羽店で撮影） */
+img.pic{display:block;width:100%;object-fit:cover;background:#2b2a26}
+.fv img.pic{height:380px;margin-top:10px;object-position:50% 10%;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 18%);mask-image:linear-gradient(180deg,transparent 0,#000 18%)}
+.feature .photo img.pic{height:320px;border-radius:14px;object-position:50% 38%}
+.trainers .wall img.pic{height:210px}
+.studio img.pic{height:300px;border-radius:12px;margin-top:18px;object-position:50% 45%}
 
 /* ボタン */
 .pill{display:inline-flex;align-items:center;justify-content:space-between;gap:14px;background:linear-gradient(90deg,var(--gold),var(--gold2));color:#fff;font-weight:900;border-radius:999px;padding:10px 12px 10px 26px;font-size:16px;letter-spacing:.06em;box-shadow:0 8px 20px rgba(163,124,54,.35)}
@@ -269,7 +275,7 @@ footer b{display:block;color:#fff;font-size:15px;letter-spacing:.08em}
     <div class="laurel"><span class="num">4.7</span>技術・仕上がり<br>の評価 ※1</div>
     <div class="laurel"><span class="num">93<small style="font-size:14px">%</small></span>リピート率<br>※2</div>
   </div>
-  <div class="ph light">【写真】トレーナー3人の切り抜き（腰から上・黒のウェア・カメラ目線）。背景は抜いて、この淡い地の上に置く</div>
+  <img class="pic" src="img/egao.jpg" alt="笑顔で施術する赤羽店のトレーナー" width="900" height="1545">
   <div class="cta-wrap"><a class="pill" href="#aki">空き状況を見る <i>→</i></a></div>
   <p class="band"><b>もみほぐしてから、伸ばす。</b><br>可動域から変える、全力ストレッチ。</p>
   <p class="cite">※1 ホットペッパービューティー掲載の評価（2026年12月1日時点・直近1年）。※2 公式サイト記載の数値（算出の条件は掲載前に確認）。効果の感じ方には個人差があります。</p>
@@ -281,7 +287,7 @@ footer b{display:block;color:#fff;font-size:15px;letter-spacing:.08em}
   <h2>もみほぐしてから、<br><span class="g">伸ばす。</span></h2>
   <p class="body">揉むだけ、伸ばすだけでは、数日で元に戻ります。硬さの原因が<b>奥の筋肉</b>に残っているからです。全力ストレッチは、<b>元格闘家のオーナー</b>がスポーツトレーニングとタイ古式マッサージの経験から編み出した手法。表面をしっかりほぐしてから、奥まで伸ばします。</p>
   <div class="photo">
-    <div class="ph">【写真】施術中・トレーナーが全身を使って伸ばしている</div>
+    <img class="pic" src="img/sesyutsu-zenshin.jpg" alt="トレーナーが全身を使って脚と股関節を伸ばしている施術の様子" width="900" height="1347" loading="lazy">
     <div class="badge"><span>元格闘家</span>が編み出した<br>体幹軸調整ストレッチ</div>
   </div>
   <ol class="method">
@@ -363,7 +369,7 @@ footer b{display:block;color:#fff;font-size:15px;letter-spacing:.08em}
 
 <!-- トレーナー -->
 <section class="trainers" id="trainer">
-  <div class="wall"><div class="ph">【顔のアップ】</div><div class="ph">【顔のアップ】</div><div class="ph">【顔のアップ】</div><div class="ph">【顔のアップ】</div></div>
+  <div class="wall"><img class="pic" src="img/stretch.jpg" alt="" style="object-position:40% 28%" loading="lazy"><img class="pic" src="img/egao.jpg" alt="" style="object-position:50% 14%" loading="lazy"><img class="pic" src="img/koshitsu.jpg" alt="" style="object-position:65% 45%" loading="lazy"><img class="pic" src="img/sesyutsu-ue.jpg" alt="" style="object-position:50% 40%" loading="lazy"></div>
   <div class="over"><span class="en">OUR<br>TRAINERS</span><b>私たちが、全力で<br>あなたの身体を変えます。</b><a class="pill white" href="#tlist" style="font-size:13px;padding:8px 10px 8px 22px">トレーナーを見る <i>↓</i></a></div>
   <div class="tlist" id="tlist">
     <div class="tcard"><div class="ph">【写真】RIKO（縦長・ウェア姿）</div><div class="t"><span class="en">RIKO</span><small>トレーナー</small><p>得意：姿勢づくり・肩甲骨<br>ひとこと：（本人の言葉）</p><a href="#aki">指名して予約する</a></div></div>
@@ -401,7 +407,7 @@ footer b{display:block;color:#fff;font-size:15px;letter-spacing:.08em}
 <section class="studio">
   <div class="ghost">STUDIO</div>
   <p class="en title">STUDIO</p>
-  <div class="ph">【写真】個室の内観（明るめ・広角）</div>
+  <img class="pic" src="img/koshitsu.jpg" alt="赤羽店の完全個室での施術の様子" width="900" height="1545" loading="lazy">
   <div class="route"><div class="ph light">①赤羽駅東口を直進</div><div class="ph light">②はんこ屋さん21を右折</div><div class="ph light">③ビルの入口</div></div>
   <table class="info">
     <tr><th>住所</th><td>東京都北区赤羽2-17-7 プライム赤羽 4階<br>赤羽駅東口から徒歩4分</td></tr>
