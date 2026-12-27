@@ -1,0 +1,63 @@
+[data-article-slug="salon-recruiting"] .feature-hero h1 {
+  font-size: clamp(1.62rem, 2.48vw, 2.55rem);
+  line-height: 1.38;
+}
+[data-article-slug="salon-recruiting"] .feature-hero h1 span:nth-child(2),
+.salon-day b, .salon-pay b { color: #ff935d; }
+[data-article-slug="salon-recruiting"] .feature-hero > img { object-position: 75% center; }
+[data-article-slug="salon-recruiting"] .feature-hero__copy { width: 66%; }
+[data-article-slug="salon-recruiting"] .article-sources ol,
+.salon-fig small { font-size: .875rem; line-height: 1.7; color: #b5bfc4; }
+[data-article-slug="salon-recruiting"] .feature-body a { text-decoration: underline; text-underline-offset: .2em; }
+.salon-section { margin-block: 0 14px; border: 1px solid var(--feature-border); border-radius: 10px; }
+.salon-section h2 { font-size: clamp(1.36rem, 2.2vw, 1.85rem); line-height: 1.5; margin: 0 0 1rem; text-wrap: balance; }
+.salon-fig { margin: 1.6rem 0; padding: clamp(1rem,2vw,1.75rem); border: 1px solid #3b464c; background: #121b20; }
+.salon-fig figcaption, .salon-table caption { font-weight: 700; text-align: left; font-size: 1.08rem; line-height: 1.55; margin-bottom: 1rem; }
+.salon-chart { display: grid; grid-template-columns: 37% 1fr; align-items: center; gap: 5%; margin: 1.5rem 0; }
+.salon-ring {
+  display: flex; flex-direction: column; justify-content: center; text-align: center; aspect-ratio: 1;
+  border-radius: 50%; max-width: 245px; width: 100%; margin: auto;
+  background: radial-gradient(closest-side,#121b20 73%,transparent 74%),conic-gradient(#ff763d 34.4%,#ffbe8c 34.4% 56.4%,#647d8b 56.4%);
+}
+.salon-ring b { font-size: clamp(1.55rem,2.8vw,2.6rem); font-variant-numeric: tabular-nums; }
+.salon-ring span { font-size: .55em; }
+.salon-ring small { line-height: 1.4; color: #fff; }
+.salon-chart ul, .salon-day { list-style: none; margin: 0; padding: 0; }
+.salon-chart li { position: relative; padding: .75rem 0 .75rem 1.25rem; line-height: 1.6; }
+.salon-chart li::before { content: ""; position: absolute; inset: 1.18rem auto auto 0; width: .74rem; height: .74rem; background: #ff763d; border-radius: 50%; }
+.salon-chart li:nth-child(2)::before { background:#ffbe8c; }
+.salon-chart li:nth-child(3)::before { background:#647d8b; }
+.salon-chart li b { color: white; display: block; font-size: 1.3rem; }
+.salon-chart li + li, .salon-day li + li, .salon-pay div { border-top: 1px solid #37444b; }
+.salon-table { width: 100%; table-layout: fixed; border-collapse: collapse; margin: 1.75rem 0; line-height: 1.75; }
+.salon-table th, .salon-table td { padding: .85rem; text-align: left; border: 1px solid #35454e; vertical-align: top; color: #e2e7eb; }
+.salon-table th { background: #18232a; }
+.salon-table thead th { color: #ffab7b; }
+.salon-terms th:first-child { width: 32%; }
+.salon-day li { display: grid; grid-template-columns: 6em 1fr; gap: .4rem; padding: .75rem 0; }
+.salon-pay div { padding-block: .8rem; line-height: 1.8; }
+.salon-pay dd { color: #d4dde1; margin: 0; }
+.salon-pay b { font-size: 1.23rem; white-space: nowrap; }
+@media(max-width: 1040px) {
+  .salon-chart { grid-template-columns: 1fr; gap: 1rem; }
+  .salon-ring { max-width: 214px; }
+}
+@media(max-width: 600px) {
+  [data-article-slug="salon-recruiting"] .feature-hero__copy { width: 100%; }
+  [data-article-slug="salon-recruiting"] .feature-hero h1 { font-size: clamp(1.45rem,7.1vw,2.2rem); }
+  [data-article-slug="salon-recruiting"] .feature-hero > img { object-position: 82% center; }
+  [data-article-slug="salon-recruiting"] .feature-band > img { object-position: 84% center; }
+  .salon-table th, .salon-table td { padding: .65rem .5rem; font-size: .92rem; }
+  .salon-day li { grid-template-columns: 1fr; gap: 0; }
+  .salon-fig { margin-inline: -.4rem; }
+}
+.salon-num { display: block; color: var(--accent-bright); font-size: 1.8rem; letter-spacing: -.05em; }
+.salon-table caption, .salon-fig figcaption { text-wrap: balance; }
+@media(min-width: 861px) and (max-width: 1020px) {
+  [data-article-slug="salon-recruiting"] .feature-hero__copy { width: 76%; padding-inline: 24px; }
+  [data-article-slug="salon-recruiting"] .feature-hero__copy > p:not(.feature-kicker):not(.feature-date) { font-size: .91rem; }
+  [data-article-slug="salon-recruiting"] .feature-band { grid-template-columns: 65px 1fr 22%; }
+}
+@media(min-width: 601px) and (max-width: 860px) {
+  [data-article-slug="salon-recruiting"] .feature-hero__copy { width: 74%; padding-inline: 25px; }
+}
