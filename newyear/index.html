@@ -51,6 +51,9 @@
   /* 縦型（9:16）の映像。スマホでは画面の高さに収まる幅まで、パソコンでは中央に細く置く */
   .ny-movie{position:relative;width:min(100%,420px,calc((100svh - 120px) * 9 / 16));min-width:240px;aspect-ratio:9/16;margin:0 auto;background:#0d0d0d;overflow:hidden}
   .ny-movie video{position:absolute;inset:0;width:100%;height:100%;border:0;display:block;object-fit:contain;background:#0d0d0d}
+  .ny-lead + .ny-lead{margin-top:-16px}
+  .ny-soudan{margin:56px 0 0;text-align:center}
+  .ny-soudan p{font-size:15px;line-height:2.1;margin:0 0 28px;text-align:left}
   .ny-sign{margin:40px 0 0;font-size:14px;line-height:2;text-align:right}
 </style>
 </head>
@@ -92,7 +95,8 @@
   <section class="section container">
     <div>
       <div class="ny-wrap">
-        <p class="ny-lead">新年のご挨拶に代えて、この一年の歩みをまとめた映像をお届けします。<br>音声が流れます。再生ボタンを押してご覧ください。</p>
+        <p class="ny-lead">2026年は本当にありがとうございました。<br>皆さまとご縁をいただけたことをとても嬉しく思い、心より感謝しております。</p>
+        <p class="ny-lead">この一年の歩みをまとめた映像をお届けします。<br>音声が流れます。再生ボタンを押してご覧ください。</p>
 
         <!-- ★年賀状の映像（縦型 1080×1920・45秒）。2026-12-31 埋め込み。
              映像は同じフォルダの movie.mp4、再生前に出る絵は poster.jpg。差し替えるときは同じ名前で上書きする。
@@ -101,6 +105,12 @@
           <video id="nyVideo" controls playsinline preload="metadata" poster="/newyear/poster.jpg" width="1080" height="1920" aria-label="株式会社CARASU 新年のご挨拶の映像">
             <source src="/newyear/movie.mp4" type="video/mp4">
           </video>
+        </div>
+
+        <!-- ご相談の案内と、営業責任者の社外向け日程調整ページへのボタン（2026-12-31 追加） -->
+        <div class="ny-soudan">
+          <p>今以上に何かお力になれそうなことがございましたら、どうぞ遠慮なくご相談ください。<br>オンラインで軽くご相談をご希望の方は、下記のリンクからお気軽に日程をご調整ください。</p>
+          <a id="nySoudan" class="btn btn--accent" href="https://carasu-ai-536037107571.asia-northeast1.run.app/y/h5v3b5bk9rse" target="_blank" rel="noopener">オンライン相談の日程を調整する <span class="arrow">→</span></a>
         </div>
 
         <p class="ny-sign">株式会社CARASU</p>
@@ -164,6 +174,8 @@
     if (!v || typeof gtag !== 'function') return;
     v.addEventListener('play', function () { gtag('event', 'newyear_movie_play'); }, { once: true });
     v.addEventListener('ended', function () { gtag('event', 'newyear_movie_complete'); }, { once: true });
+    var s = document.getElementById('nySoudan');
+    if (s) s.addEventListener('click', function () { gtag('event', 'newyear_soudan_click'); });
   })();
 </script>
 </body>
