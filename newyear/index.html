@@ -48,10 +48,9 @@
 <style>
   .ny-wrap{max-width:960px;margin:0 auto;padding:0 0 96px}
   .ny-lead{font-size:15px;line-height:2.1;margin:0 0 40px}
-  .ny-movie{position:relative;width:100%;aspect-ratio:16/9;background:#0d0d0d;color:#f4f3ef;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:14px}
-  .ny-movie iframe,.ny-movie video{position:absolute;inset:0;width:100%;height:100%;border:0}
-  .ny-movie .en{font-family:'Anton',sans-serif;font-size:clamp(28px,6vw,56px);letter-spacing:.06em;line-height:1}
-  .ny-movie .jp{font-size:13px;letter-spacing:.18em}
+  /* 縦型（9:16）の映像。スマホでは画面の高さに収まる幅まで、パソコンでは中央に細く置く */
+  .ny-movie{position:relative;width:min(100%,420px,calc((100svh - 120px) * 9 / 16));min-width:240px;aspect-ratio:9/16;margin:0 auto;background:#0d0d0d;overflow:hidden}
+  .ny-movie video{position:absolute;inset:0;width:100%;height:100%;border:0;display:block;object-fit:contain;background:#0d0d0d}
   .ny-sign{margin:40px 0 0;font-size:14px;line-height:2;text-align:right}
 </style>
 </head>
@@ -93,14 +92,15 @@
   <section class="section container">
     <div>
       <div class="ny-wrap">
-        <p class="ny-lead">この一年の歩みをまとめた映像を、こちらのページで公開いたします。<br>ただいま準備中です。公開まで、いましばらくお待ちください。</p>
+        <p class="ny-lead">新年のご挨拶に代えて、この一年の歩みをまとめた映像をお届けします。<br>音声が流れます。再生ボタンを押してご覧ください。</p>
 
-        <!-- ★映像の置き場所。出来上がったら、下の .ny-movie の中身（.en と .jp の2行）を
-             YouTube の埋め込み（iframe）または video タグに置き換える。枠の大きさはそのまま使える。
+        <!-- ★年賀状の映像（縦型 1080×1920・45秒）。2026-12-31 埋め込み。
+             映像は同じフォルダの movie.mp4、再生前に出る絵は poster.jpg。差し替えるときは同じ名前で上書きする。
              年賀状の QR コードはこのページ（https://carasu.jp/newyear/）を指しているので、住所は変えない。 -->
         <div class="ny-movie" id="nyMovie">
-          <div class="en">2027.01.01</div>
-          <div class="jp">公開予定</div>
+          <video id="nyVideo" controls playsinline preload="metadata" poster="/newyear/poster.jpg" width="1080" height="1920" aria-label="株式会社CARASU 新年のご挨拶の映像">
+            <source src="/newyear/movie.mp4" type="video/mp4">
+          </video>
         </div>
 
         <p class="ny-sign">株式会社CARASU</p>
@@ -157,5 +157,14 @@
 </footer>
 
 <script src="/assets/js/main.js"></script>
+<script>
+  /* 再生された回数と最後まで見られた回数を GA4 に送る（1回の表示につき各1回） */
+  (function () {
+    var v = document.getElementById('nyVideo');
+    if (!v || typeof gtag !== 'function') return;
+    v.addEventListener('play', function () { gtag('event', 'newyear_movie_play'); }, { once: true });
+    v.addEventListener('ended', function () { gtag('event', 'newyear_movie_complete'); }, { once: true });
+  })();
+</script>
 </body>
 </html>
